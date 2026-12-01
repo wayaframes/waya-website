@@ -715,5 +715,43 @@
         "Yes. Build the fishbone first to see the range of possible causes, then run 5 Whys down each bone that looks likely until you reach a cause you can act on."
       ]
     }
+  ],
+  "experiment-platform-waya-os-subscription": [
+    {
+      "q": "What is Waya Pre OS?",
+      "a": [
+        "An MCP server that runs inside your own Claude. It holds your Ikigai, business case, mission and values, and every experiment, decides what runs next, and hands the work to agents in your Claude. The Experiment Platform is its core: define, build, track, and analyze each assumption, then run a sharper round."
+      ]
+    },
+    {
+      "q": "What do I need to use it?",
+      "a": [
+        "A paid Claude plan (Pro or Max), a Google Workspace account, and a GitHub account. The free GitHub plan is enough. A domain is useful once you publish your website and landing pages."
+      ]
+    },
+    {
+      "q": "Is there any coaching or consulting?",
+      "a": [
+        "No. The subscription is self-serve: you run Waya Pre OS in your own Claude. If you want coaches, a cohort, and weekly private sessions, that is the 12 Weeks to PMF program."
+      ]
+    },
+    {
+      "q": "How is this different from 12 Weeks to PMF?",
+      "a": [
+        "12 Weeks to PMF is a coached program: $3,000 for 12 weeks, with a small cohort, a weekly group session, and a weekly private hour with a founder coach. The subscription is $99 a month and has no coaching. You get the platform and run it yourself."
+      ]
+    },
+    {
+      "q": "Will it send emails or messages without me?",
+      "a": [
+        "No. Waya Pre OS drafts campaigns and counts the results, but nothing reaches a customer without your approval."
+      ]
+    },
+    {
+      "q": "Do I need to buy a stack of tools first?",
+      "a": [
+        "No. You start light: a Google Sheet as the CRM, GitHub for tickets, drafts in your own inbox, and a one-page website. A bigger tool comes in only when the work outgrows the light one, and only if Claude can run it through MCP."
+      ]
+    }
   ]
 }
