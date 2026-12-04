@@ -17,7 +17,7 @@ Keep this file factual. Open questions, gaps and ticket numbers go in the privat
 | Embedded setup app, `lean-ai/setup/app/` | No footer. A tool loaded in an iframe on `lean-ai/setup/`, which has the footer | n/a | 2026-10-22 |
 | `sitemap.xml` and `llms.txt` | The four page URLs and dates | n/a | 2026-10-22 |
 | Cookie banner, `assets/analytics.js` | Cookie notice with Decline and Accept | n/a | 2026-10-22 |
-| Pages with an embedded form: case studies, solutions, lean-ai, planning guide, naama-moran bundle, experiment-platform/apply | The form, plus the page footer | `snippet:form_footer` | not yet checked |
+| Pages with an embedded form: case studies, solutions, lean-ai, planning guide, naama-moran 5 hour bundle and 1 hour pages, experiment-platform/apply | The form, plus the page footer | `snippet:form_footer` | not yet checked |
 | Program checkout, `pre-pmf-mcp/payments/` | Checkout form; footer legal links | `snippet:checkout_terms` | not yet checked |
 | Program booking page and booking confirmation email | Refund terms and how to cancel | `snippet:program_booking_terms` | not yet checked |
 | Welcome page after payment, `experiment-platform/welcome/` | Footer legal links | n/a | not yet checked |
