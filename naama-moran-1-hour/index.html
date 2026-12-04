@@ -32,7 +32,7 @@
   /* Bio */
   .bio { background: var(--waya-paper); }
   .bio-grid {
-    display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: center;
+    display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: start;
     max-width: 1040px; margin: 0 auto;
   }
   .bio-grid img {
@@ -41,18 +41,37 @@
   }
   .bio-copy .bio-lead {
     font-family: var(--font-display); font-weight: 700;
-    font-size: 28px; line-height: 1.25; letter-spacing: -0.015em;
+    font-size: 23px; line-height: 1.4; letter-spacing: -0.01em;
     color: var(--waya-charcoal); text-wrap: balance;
   }
   .bio-copy p { font-size: 16.5px; line-height: 1.7; color: var(--waya-ink); }
   .bio-copy p + p { margin-top: 16px; }
   .bio-copy .bio-lead + p { margin-top: 22px; }
+  .help-title {
+    margin-top: 36px;
+    font-family: var(--font-display); font-size: 15px; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase; color: var(--waya-rust);
+  }
+  .help-list { list-style: none; counter-reset: help; margin-top: 10px; }
+  .help-list li {
+    counter-increment: help; position: relative;
+    padding: 14px 0 14px 44px; border-bottom: 1px solid var(--border-1);
+    font-size: 15.5px; line-height: 1.6; color: var(--waya-ink);
+  }
+  .help-list li:last-child { border-bottom: 0; }
+  .help-list li::before {
+    content: counter(help) ".";
+    position: absolute; left: 0; top: 16px;
+    font-family: var(--font-display); font-weight: 700;
+    font-size: 14px; letter-spacing: 0.1em; color: var(--waya-rust);
+  }
+  .help-list strong { font-family: var(--font-display); font-weight: 600; color: var(--waya-charcoal); }
 
   @media (max-width: 960px) {
     .hero.bundle h1 { font-size: 40px; }
     .bio-grid { grid-template-columns: 1fr; gap: 36px; }
     .bio-grid img { max-width: 360px; margin: 0 auto; }
-    .bio-copy .bio-lead { font-size: 24px; }
+    .bio-copy .bio-lead { font-size: 20px; }
   }
 </style>
 </head>
@@ -124,13 +143,20 @@
   <div class="bio-grid">
     <img src="/assets/images/headshots/naama-portrait.jpg" width="800" height="1200" alt="Na'ama Moran">
     <div class="bio-copy">
-      <p class="bio-lead">Most founders build companies. A few build the systems that keep them from breaking.</p>
-      <p>Scaled Cheetah from zero to $150M in revenue, 350+ employees, and raised &gt; $130M - then rebuilt it after losing 80% of revenue overnight during COVID.</p>
-      <p>I grew up in a small village in Israel, raised by a turkey farmer and a schoolteacher. My parents taught me hard work. Israel taught me resilience.</p>
-      <p>Co-founded and exited multiple startups (Zappedy → Groupon, Sourcery → Xenon Partners, Cheetah → Pepper). Started my career in NYC finance, then left to build in Silicon Valley. I love hands-on operations - building systems, teams, and talent.</p>
-      <p>Angel investor and mentor to founders through Stanford’s StartX and Alchemist Accelerator.</p>
-      <p>Now building Waya - working hands-on with Series A-C founders navigating scale, crisis, and playbook reinvention. We offer an intensive Lean strategy workshop, an AI-enabled operating system, and an expert network - replacing guesswork with structure, and moving from chaos to clarity.</p>
-      <p>It’s the system I wish I had when scaling and pivoting Cheetah.</p>
+      <p class="bio-lead">I help mission driven founders build the teams and operating systems they need to scale, navigate a crisis, or rethink how the business runs.</p>
+      <p>As co-founder and CEO of Cheetah, I grew the company from zero to $150M in revenue and more than 350 employees, raised over $130M, and rebuilt the business after COVID wiped out 80% of our revenue overnight.</p>
+      <p>I grew up in a small village, the daughter of a turkey farmer and a schoolteacher, and started my career in New York finance before moving to Silicon Valley to build companies. I’m also an angel investor and mentor founders through YC, Stanford’s StartX and Alchemist Accelerator.</p>
+      <p>Today, I work hands-on with founders to turn strategy into day-to-day operations through an intensive Lean strategy workshop, an AI-enabled operating system, and a network of experienced operators.</p>
+      <p>It’s the support I wish I’d had when I was scaling and rebuilding Cheetah.</p>
+
+      <h2 class="help-title">Where I can help you</h2>
+      <ol class="help-list">
+        <li><strong>Product-market fit</strong> — Identify your best-fit customers, test what they’ll pay for, and decide where to focus.</li>
+        <li><strong>Positioning and category definition</strong> — Clarify how you position your company for growth and what category you want to compete in or create.</li>
+        <li><strong>Fundraising and M&amp;A</strong> — Shape your investor narrative, plan your raise, or evaluate acquisition opportunities.</li>
+        <li><strong>Team building and culture</strong> — Design your organization, build your leadership team, and put your values into practice.</li>
+        <li><strong>Operations for scale</strong> — Build the processes, accountability, and operating rhythms your team needs as the business grows.</li>
+      </ol>
     </div>
   </div>
 </section>
