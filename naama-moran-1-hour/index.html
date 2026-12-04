@@ -29,8 +29,30 @@
   /* Matches the form's data-height so it never collapses to the browser's 150px default */
   .form-card iframe { display: block; min-height: 777px; }
 
+  /* Bio */
+  .bio { background: var(--waya-paper); }
+  .bio-grid {
+    display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: center;
+    max-width: 1040px; margin: 0 auto;
+  }
+  .bio-grid img {
+    width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover;
+    border-radius: 18px; box-shadow: var(--shadow-1);
+  }
+  .bio-copy .bio-lead {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: 28px; line-height: 1.25; letter-spacing: -0.015em;
+    color: var(--waya-charcoal); text-wrap: balance;
+  }
+  .bio-copy p { font-size: 16.5px; line-height: 1.7; color: var(--waya-ink); }
+  .bio-copy p + p { margin-top: 16px; }
+  .bio-copy .bio-lead + p { margin-top: 22px; }
+
   @media (max-width: 960px) {
     .hero.bundle h1 { font-size: 40px; }
+    .bio-grid { grid-template-columns: 1fr; gap: 36px; }
+    .bio-grid img { max-width: 360px; margin: 0 auto; }
+    .bio-copy .bio-lead { font-size: 24px; }
   }
 </style>
 </head>
@@ -93,6 +115,22 @@
     <div class="hero-content">
       <div class="eyebrow">Na'ama Moran</div>
       <h1>1 Hour Consultation</h1>
+    </div>
+  </div>
+</section>
+
+<!-- =============== BIO =============== -->
+<section class="bio">
+  <div class="bio-grid">
+    <img src="/assets/images/headshots/naama-portrait.jpg" width="800" height="1200" alt="Na'ama Moran">
+    <div class="bio-copy">
+      <p class="bio-lead">Most founders build companies. A few build the systems that keep them from breaking.</p>
+      <p>Scaled Cheetah from zero to $150M in revenue, 350+ employees, and raised &gt; $130M - then rebuilt it after losing 80% of revenue overnight during COVID.</p>
+      <p>I grew up in a small village in Israel, raised by a turkey farmer and a schoolteacher. My parents taught me hard work. Israel taught me resilience.</p>
+      <p>Co-founded and exited multiple startups (Zappedy → Groupon, Sourcery → Xenon Partners, Cheetah → Pepper). Started my career in NYC finance, then left to build in Silicon Valley. I love hands-on operations - building systems, teams, and talent.</p>
+      <p>Angel investor and mentor to founders through Stanford’s StartX and Alchemist Accelerator.</p>
+      <p>Now building Waya - working hands-on with Series A-C founders navigating scale, crisis, and playbook reinvention. We offer an intensive Lean strategy workshop, an AI-enabled operating system, and an expert network - replacing guesswork with structure, and moving from chaos to clarity.</p>
+      <p>It’s the system I wish I had when scaling and pivoting Cheetah.</p>
     </div>
   </div>
 </section>
