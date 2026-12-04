@@ -46,6 +46,14 @@
   }
   .bio-copy p { font-size: 16.5px; line-height: 1.7; color: var(--waya-ink); }
   .bio-copy p + p { margin-top: 16px; }
+  /* Justified text in the bio and the help list */
+  .bio-copy p, .help-list li { text-align: justify; }
+  .bio-copy .bio-lead { text-wrap: wrap; }
+  /* Narrow phone columns: hyphenate long words so justified lines don't open wide gaps */
+  @media (max-width: 640px) {
+    .bio-copy p, .help-list li { -webkit-hyphens: auto; hyphens: auto; }
+    .bio-copy .bio-lead { -webkit-hyphens: manual; hyphens: manual; }
+  }
   .bio-copy .bio-lead + p { margin-top: 22px; }
   .help { max-width: 1040px; margin: 56px auto 0; }
   .help-title {
