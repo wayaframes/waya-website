@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>8 Weeks to Grow Without Breaking Your Ops: Lean AI – Waya</title>
-<meta name="description" content="8 weeks to grow without breaking your operations, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method running.">
+<title>8 Weeks to Get Revenue Growing Again: Lean AI – Waya</title>
+<meta name="description" content="8 weeks to get revenue growing again, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method to find the next roadblock.">
 <link rel="canonical" href="https://www.wayaframes.com/lean-ai/growth/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Waya">
-<meta property="og:title" content="8 Weeks to Grow Without Breaking Your Ops: Lean AI – Waya">
-<meta property="og:description" content="8 weeks to grow without breaking your operations, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method running.">
+<meta property="og:title" content="8 Weeks to Get Revenue Growing Again: Lean AI – Waya">
+<meta property="og:description" content="8 weeks to get revenue growing again, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method to find the next roadblock.">
 <meta property="og:url" content="https://www.wayaframes.com/lean-ai/growth/">
 <meta property="og:image" content="https://www.wayaframes.com/assets/images/og/waya-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Sage mountain range under a pale sky, the Waya hero image">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="8 Weeks to Grow Without Breaking Your Ops: Lean AI – Waya">
-<meta name="twitter:description" content="8 weeks to grow without breaking your operations, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method running.">
+<meta name="twitter:title" content="8 Weeks to Get Revenue Growing Again: Lean AI – Waya">
+<meta name="twitter:description" content="8 weeks to get revenue growing again, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method to find the next roadblock.">
 <meta name="twitter:image" content="https://www.wayaframes.com/assets/images/og/waya-og.jpg">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="stylesheet" href="/assets/styles.css?v=31">
@@ -30,7 +30,8 @@
   1. Structure mirrors /experiment-platform/cohort/; content comes from /lean-ai/.
   2. No apply/checkout page exists yet, so every "Apply for the Program" button
      goes to the consultation booking link (utm_button only; the engine in analytics.js adds the campaign).
-  3. No price or start date shown. Rolling start, no cohorts (founder, 2026-11-30). 1-2 sessions/week (founder, 2026-12-15).
+  3. No price or start date shown. Rolling start, no cohorts (founder, 2026-11-30). 1-2 sessions/week, all one-on-one,
+     no group session (founder, 2026-12-15).
   4. Revenue-growth framing of /lean-ai/cohort/ for campaigns (founder, 2026-12-15). Same program, same booking link.
 -->
 
@@ -38,7 +39,7 @@
   :root{ --border-2: rgba(56,63,59,0.28); --shadow-2: 0 4px 14px rgba(31,36,34,0.08),0 1px 2px rgba(31,36,34,0.05); --waya-white:#FFFFFF; }
 
   /* ---------- Hero (page-specific additions to the shared hero) ---------- */
-  .hero h1 { font-size: min(43px, calc((100vw - 72px) / 20.5)); }
+  .hero h1 { font-size: min(50px, calc((100vw - 72px) / 17.9)); }
   .hero h1 { white-space: nowrap; }
   .hero .hero-subtitle {
     margin-top: 14px;
@@ -228,6 +229,9 @@
     font-family: var(--font-body); font-size: 14.5px;
     color: var(--waya-ink); padding-left: 20px; position: relative;
   }
+  /* One-on-one only: a single card, centred */
+  .format-grid.format-single { grid-template-columns: 1fr; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .format-single .format-card { display: flex; flex-direction: column; }
   .format-card .detail span::before {
     content: '▸'; position: absolute; left: 0; top: 2px;
     color: var(--waya-sage); font-size: 12px;
@@ -256,7 +260,7 @@
 
   /* ---------- Responsive ---------- */
   @media (max-width: 960px) {
-    .hero h1 { font-size: min(43px, calc((100vw - 72px) / 20.5)); }
+    .hero h1 { font-size: min(44px, calc((100vw - 72px) / 17.9)); }
     .module-row { grid-template-columns: 1fr; gap: 24px; padding: 44px 0; }
     .module-aside { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 16px; }
     .ghost-num { display: none; }
@@ -375,7 +379,7 @@
       "name": "Who is this program for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mission-driven operators with a working business that is ready to grow, and operations that can't keep up. Each new customer adds more strain than it should. You want to find what is holding growth back and fix it without cutting what the company stands for. You can start any week, and the group stays small, so both the group session and your private hour stay focused on your numbers."
+        "text": "Mission-driven operators with a working business that is ready to grow, and operations that can't keep up. Each new customer adds more strain than it should. You want to find what is holding growth back and fix it without cutting what the company stands for. You can start any week. Every session is one-on-one, so the time goes to your company and your numbers."
       }
     },
     {
@@ -383,7 +387,7 @@
       "name": "What does the weekly commitment look like?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One or two sessions a week: a group session with everyone in the program, and a private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls."
+        "text": "One or two private sessions a week on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls."
       }
     },
     {
@@ -434,8 +438,8 @@
   "@context": "https://schema.org",
   "@type": "Course",
   "@id": "https://www.wayaframes.com/lean-ai/growth/#course",
-  "name": "8 Weeks to Grow Without Breaking Your Ops",
-  "description": "8 weeks to grow without breaking your operations, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method running.",
+  "name": "8 Weeks to Get Revenue Growing Again",
+  "description": "8 weeks to get revenue growing again, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method to find the next roadblock.",
   "url": "https://www.wayaframes.com/lean-ai/growth/",
   "video": { "@id": "https://www.wayaframes.com/lean-ai/growth/#video" },
   "provider": {
@@ -514,10 +518,10 @@
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-content">
-      <h1>8 weeks to grow without breaking your ops</h1>
+      <h1>8 weeks to get revenue growing again</h1>
       <p class="hero-subtitle">Lean AI for mission-driven operators</p>
       <p class="sub">
-        Hands-on program led by operators who grew Cheetah from $75M to $155M while building its own warehouses, and helped a startup grow ARR from $7.3M to $10M in one quarter. Find what is holding growth back, fix the root cause, and keep the method running inside the AI assistant you already use.
+        Hands-on program led by operators who grew Cheetah from $75M to $155M while vertically integrating, and helped a stalled startup grow ARR from $7.3M to $10M in one quarter. Find what is holding growth back, fix the root cause, and keep the method to find the next roadblock.
       </p>
       <div class="hero-cta">
         <a class="btn-rust" href="https://api.leadconnectorhq.com/widget/bookings/ops-intro-call?utm_button=hero">Apply for the Program</a>
@@ -556,7 +560,7 @@
           </p>
           <div class="process-label">The process</div>
           <ol>
-            <li>Break revenue down by product, customer, and sales/marketing channel, and find where operations hold it back.</li>
+            <li>Break revenue down by product, customer, and channel to see where growth stalls.</li>
             <li>Find where the key problems are, and define the one you will work on.</li>
             <li>Measure the current state and set the targets.</li>
             <li>Start the A3 you will work from for the rest of the program.</li>
@@ -580,7 +584,7 @@
           <ol>
             <li>Tighten the problem statement against SMART-P criteria.</li>
             <li>Run 5 Whys for a contained issue, or Fishbone when it crosses teams.</li>
-            <li>Check each root cause against on-the-ground data, so you are fixing the root problem and not a symptom.</li>
+            <li>Check each root cause against on-the-ground data, so you are fixing the root cause and not a symptom.</li>
           </ol>
         </div>
       </article>
@@ -599,9 +603,9 @@
           </p>
           <div class="process-label">The process</div>
           <ol>
-            <li>Build real tests, each one aimed at your growth targets.</li>
-            <li>Rank them by impact against effort, and check the top picks against your mission and values.</li>
-            <li>Write the action plan: each test with an owner, a date, and a pass or fail number.</li>
+            <li>Give each test one number it has to move.</li>
+            <li>Rank them by impact against effort.</li>
+            <li>Write the action plan: each action with an owner and a date.</li>
           </ol>
         </div>
       </article>
@@ -616,7 +620,7 @@
         <div class="module-main">
           <h2>Run, learn, and lock it in</h2>
           <p class="lede">
-            Run the action plan and watch the numbers move. Each week you bring the results to your coaching hour, read them, and adjust.
+            Run the action plan and watch the numbers move. Each week you bring the results to your coaching session, review them, and adjust.
           </p>
           <div class="process-label">The process</div>
           <ol>
@@ -728,26 +732,16 @@
 <section id="format">
   <div class="container">
     <div class="section-eyebrow">How It Runs</div>
-    <h2 class="section-title">Small group of experienced operators.<br>Run by Lean experts and successful operators.</h2>
+    <h2 class="section-title">Run one-on-one by Lean experts and successful operators.</h2>
 
-    <div class="format-grid">
+    <div class="format-grid format-single">
       <article class="format-card">
-        <div class="tag">Every week · Group</div>
-        <h3>The group session</h3>
-        <p>A weekly group session on the Lean AI frameworks. Learn the method and from each other's growth problems.</p>
-        <div class="detail">
-          <span>Led by operators who scaled from $0 to $150M in revenue</span>
-          <span>Framework walk-throughs and live Q&amp;A</span>
-          <span>Shared learning across the program</span>
-        </div>
-      </article>
-
-      <article class="format-card">
-        <div class="tag">Every week · Private</div>
-        <h3>Your coaching hour</h3>
-        <p>One private hour each week, dedicated to your company and your growth.</p>
+        <div class="tag">Every week · One-on-one</div>
+        <h3>Your coaching sessions</h3>
+        <p>One or two private sessions each week, dedicated to your company and your growth.</p>
         <div class="detail">
           <span>One-on-one with Na'ama or Vince</span>
+          <span>Led by operators who scaled from $0 to $150M in revenue</span>
           <span>Your numbers, your root causes, your experiments</span>
           <span>Direct accountability, with weekly homework assignments</span>
         </div>
@@ -759,7 +753,7 @@
 <!-- =============== PULL-QUOTE BAND =============== -->
 <section class="pullquote-band">
   <blockquote>
-    Growth doesn't come from working harder. It comes from fixing the real cause.
+    Growth doesn't come from working harder. It comes from fixing the main blocker.
   </blockquote>
   <div class="section-cta"><a class="btn-rust" href="https://api.leadconnectorhq.com/widget/bookings/ops-intro-call?utm_button=pullquote">Apply for the Program</a></div>
 </section>
@@ -775,14 +769,14 @@
         <summary>Who is this program for?</summary>
         <div class="answer">
           <p>Mission-driven operators with a working business that is ready to grow, and operations that can't keep up. Each new customer adds more strain than it should. You want to find what is holding growth back and fix it without cutting what the company stands for.</p>
-          <p>You can start any week, and the group stays small, so both the group session and your private hour stay focused on your numbers.</p>
+          <p>You can start any week. Every session is one-on-one, so the time goes to your company and your numbers.</p>
         </div>
       </details>
 
       <details class="faq-item">
         <summary>What does the weekly commitment look like?</summary>
         <div class="answer">
-          <p>One or two sessions a week: a group session with everyone in the program, and a private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls.</p>
+          <p>One or two private sessions a week on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls.</p>
         </div>
       </details>
 
