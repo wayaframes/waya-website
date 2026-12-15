@@ -30,6 +30,8 @@
 - [Build a Business That Brings Your Work and Life Into Alignment](https://www.wayaframes.com/experiment-platform/parent-founder/): A 12-week program for parents building a company around family life: test your idea with real customers and decide go, pivot or stop with evidence.
 - [The Waya Experiments Platform](https://www.wayaframes.com/experiment-platform/detail/): Waya Experiments Platform: find product-market fit by testing core business assumptions with paying customers, not AI output. Run it in 12 Weeks to PMF.
 - [8 Weeks to Higher Margins](https://www.wayaframes.com/lean-ai/cohort/): 8 weeks to increase your margins with Lean AI, for mission-driven operators. Find what is hurting your margin, fix the root cause, and keep the method running.
+- [8 Weeks to Fix Ops Bottlenecks](https://www.wayaframes.com/lean-ai/bottlenecks/): 8 weeks to fix what is slowing your operations down, with Lean AI. Find the real bottleneck, fix the root cause, and keep the method running.
+- [8 Weeks to Grow Without Breaking Your Ops](https://www.wayaframes.com/lean-ai/growth/): 8 weeks to grow without breaking your operations, with Lean AI. Find what is holding growth back, fix the root cause, and keep the method running.
 - [Free Planning Guide: The Plan That Reaches The Work – Waya](https://www.wayaframes.com/planning-guide/): A free 90-minute system for turning quarterly objectives into tasks your team actually works on. Six steps, four traps, four real examples from our own work.
 - [Privacy Policy](https://www.wayaframes.com/privacy-policy/): What Waya collects through its services, website, and calls, why we collect it, who processes it for us, how long we keep it, and what your rights are.
 - [Terms of Service](https://www.wayaframes.com/terms-of-service/): The terms for Waya's methodology services, the programs we sell, and wayaframes.com: acceptable use, your content, refunds, fees, and liability.
@@ -311,11 +313,11 @@ Source: https://www.wayaframes.com/lean-ai/cohort/
 
 **Q: Who is this program for?**
 
-A: Mission-driven operators with a working business and a margin that is thinner than it should be. You have revenue, customers, and costs you can look at. You want to know where the money goes and fix it without cutting what the company stands for. The program is small, 5 to 7 operators, so both the group session and your private hour stay focused on your numbers.
+A: Mission-driven operators with a working business and a margin that is thinner than it should be. You have revenue, customers, and costs you can look at. You want to know where the money goes and fix it without cutting what the company stands for. You can start any week, and the group stays small, so both the group session and your private hour stay focused on your numbers.
 
 **Q: What does the weekly commitment look like?**
 
-A: Two sessions a week: one group session with everyone in the program, and one private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls.
+A: One or two sessions a week: a group session with everyone in the program, and a private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls.
 
 **Q: What is Lean AI?**
 
@@ -336,6 +338,68 @@ A: A clear path to increase your margins. A written A3 on your biggest margin pr
 **Q: How do I join?**
 
 A: Apply by scheduling an intro call, where we get to know you, your business, your margin challenge, and decide together whether this program is the right fit for you.
+
+### 8 Weeks to Fix Ops Bottlenecks
+Source: https://www.wayaframes.com/lean-ai/bottlenecks/
+
+**Q: Who is this program for?**
+
+A: Mission-driven operators with a working business and operations that can't keep up. Work piles up, customers wait, and your team spends the day on workarounds. You want to find the real bottleneck and fix it without cutting what the company stands for. You can start any week, and the group stays small, so both the group session and your private hour stay focused on your numbers.
+
+**Q: What does the weekly commitment look like?**
+
+A: One or two sessions a week: a group session with everyone in the program, and a private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls.
+
+**Q: What is Lean AI?**
+
+A: Lean AI is an MCP server, a small service you connect to your AI assistant. It adds a set of WayaFrames: A3 thinking, gap analysis, experiment design, and impact vs effort. You describe a problem in your own words, and the assistant runs the right method with you. You set it up in week one and keep it after the program.
+
+**Q: How is this different from just asking Claude or ChatGPT?**
+
+A: On its own, a general assistant answers whatever you ask, and it will suggest fixes before anyone knows the cause. Lean AI gives it a method: pin down the problem with numbers, find the root cause with evidence, then test a fix. The program adds people who have done it: Na'ama and Vince built that method scaling Cheetah to $150M in revenue and 350+ employees.
+
+**Q: Who runs the sessions?**
+
+A: Na'ama and Vince. Both are operators who have built, scaled, and rebuilt companies.
+
+**Q: What will I have by the end?**
+
+A: A clear plan to fix your biggest bottleneck. A written A3 on the problem, root causes backed by data, a ranked list of fixes, and experiments with results. You also keep Lean AI in your assistant, so you can run the same method on the next problem without us.
+
+**Q: How do I join?**
+
+A: Apply by scheduling an intro call, where we get to know you, your business, and what is slowing it down. Then we decide together whether this program is the right fit for you.
+
+### 8 Weeks to Grow Without Breaking Your Ops
+Source: https://www.wayaframes.com/lean-ai/growth/
+
+**Q: Who is this program for?**
+
+A: Mission-driven operators with a working business that is ready to grow, and operations that can't keep up. Each new customer adds more strain than it should. You want to find what is holding growth back and fix it without cutting what the company stands for. You can start any week, and the group stays small, so both the group session and your private hour stay focused on your numbers.
+
+**Q: What does the weekly commitment look like?**
+
+A: One or two sessions a week: a group session with everyone in the program, and a private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls.
+
+**Q: What is Lean AI?**
+
+A: Lean AI is an MCP server, a small service you connect to your AI assistant. It adds a set of WayaFrames: A3 thinking, gap analysis, experiment design, and impact vs effort. You describe a problem in your own words, and the assistant runs the right method with you. You set it up in week one and keep it after the program.
+
+**Q: How is this different from just asking Claude or ChatGPT?**
+
+A: On its own, a general assistant answers whatever you ask, and it will suggest fixes before anyone knows the cause. Lean AI gives it a method: pin down the problem with numbers, find the root cause with evidence, then test a fix. The program adds people who have done it: Na'ama and Vince built that method scaling Cheetah to $150M in revenue and 350+ employees.
+
+**Q: Who runs the sessions?**
+
+A: Na'ama and Vince. Both are operators who have built, scaled, and rebuilt companies.
+
+**Q: What will I have by the end?**
+
+A: A clear plan to grow. A written A3 on what is holding growth back, root causes backed by data, a ranked list of fixes, and experiments with results. You also keep Lean AI in your assistant, so you can run the same method on the next problem without us.
+
+**Q: How do I join?**
+
+A: Apply by scheduling an intro call, where we get to know you, your business, and what is holding growth back. Then we decide together whether this program is the right fit for you.
 
 ### Free Planning Guide: The Plan That Reaches The Work – Waya
 Source: https://www.wayaframes.com/planning-guide/
