@@ -394,7 +394,7 @@ window.WAYA_GROUPS = {
     programLabel: "the 8 Weeks to Higher Margins program",
     methods: "A3 thinking, gap analysis, root cause analysis, Kaizen",
     cases: ["ap-automation-margin", "warehouse-quality", "cash-float"],
-    bridge: "The method behind these results, A3 thinking from the problem to the fix, is what we run with you in the 8 Weeks to Higher Margins program. A Waya expert guides you through your own margin problem while you learn alongside other operators doing the same.\n\nLean AI keeps the method running after the eight weeks end.",
+    bridge: "The method behind these results, A3 thinking from the problem to the fix, is what we run with you in the 8 Weeks to Higher Margins program. A Waya expert works with you one-on-one on your own margin problem.\n\nLean AI keeps the method running after the eight weeks end.",
     program: { name: "8 Weeks to Higher Margins", url: "/lean-ai/cohort/" },
     root: "ops-intro-call"
   },
