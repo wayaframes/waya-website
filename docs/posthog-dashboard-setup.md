@@ -7,6 +7,7 @@ Build once in PostHog → **New dashboard**. Add these insights (Phase 1; the fu
 3. **Landing pages** — Trends → `$pageview`, breakdown by `$pathname` (where visitors come in).
 4. **Conversion funnel** — Funnels → step 1 `$pageview`, step 2 `cta_schedule_call_clicked`. Add breakdown by `utm_source`. (Phase 2 adds `booking_completed` as step 3.)
 5. **CTA by location** — Trends → `cta_schedule_call_clicked`, breakdown by `location` (hero, nav, challenge, path, pullquote, final_cta, …).
+   - **Waya Pre OS subscription funnel** — Funnels → step 1 `$pageview` where `$pathname` = `/experiment-platform/waya-os-subscription/`, step 2 `cta_subscribe_clicked` (breakdown by `location`), step 3 `$pageview` where `$pathname` = `/experiment-platform/waya-os-subscription/payment/`. Break down by `utm_campaign` / `utm_content` to compare email campaigns.
 6. **Thought leadership** — Trends → `outbound_click` breakdown by `network`; second tile: `$pageview` where `$referring_domain` is one of `linkedin.com` / `youtube.com` / `substack.com`.
 7. **What they read** — PostHog → **Heatmaps**; open each key page URL and review scroll + click maps (no dashboard tile needed).
 
@@ -15,6 +16,7 @@ Build once in PostHog → **New dashboard**. Add these insights (Phase 1; the fu
 | Event | Fires when | Properties |
 |---|---|---|
 | `cta_schedule_call_clicked` | click any `leadconnectorhq.com` booking CTA | `location` (from `utm_content`), `service` (booking slug), `href` |
+| `cta_subscribe_clicked` | click a link that carries `data-waya-event="cta_subscribe_clicked"` (the Subscribe now buttons on `/experiment-platform/waya-os-subscription/`). Any link can name its own event this way; the name must be `a-z0-9_`. | `location` (from `utm_button`), `page`, `utm_*` (first-touch attribution), `href` |
 | `service_nav_clicked` | click an internal service-page link | `service`, `source` (`nav` / `footer` / `grid`) |
 | `carousel_interacted` | click the pillar carousel ‹ / › | `direction` (`prev` / `next`) |
 | `outbound_click` | click a LinkedIn / YouTube / Substack link | `network`, `href` |

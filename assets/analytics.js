@@ -219,6 +219,22 @@
       if (!a) return;
       var href = a.getAttribute('href') || '';
 
+      var named = a.getAttribute('data-waya-event');           // CTA that names its own event, e.g.
+      if (named && /^[a-z0-9_]+$/.test(named)) {               // cta_subscribe_clicked on Subscribe buttons
+        var nq = parseQuery(href), nattr = currentAttribution();
+        ph.capture(named, {
+          location: nq.utm_button || null,
+          page: location.pathname,
+          utm_source: nattr.utm_source || null,
+          utm_medium: nattr.utm_medium || null,
+          utm_campaign: nattr.utm_campaign || null,
+          utm_content: nattr.utm_content || null,
+          utm_term: nattr.utm_term || null,
+          href: href
+        });
+        return;
+      }
+
       if (href.indexOf('leadconnectorhq.com') !== -1) {         // CTA → booking widget
         var u = parseQuery(href);
         var attr = currentAttribution();
