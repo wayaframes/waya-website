@@ -169,13 +169,13 @@
       "q": "Who is this program for?",
       "a": [
         "Mission-driven operators with a working business and a margin that is thinner than it should be. You have revenue, customers, and costs you can look at. You want to know where the money goes and fix it without cutting what the company stands for.",
-        "The program is small, 5 to 7 operators, so both the group session and your private hour stay focused on your numbers."
+        "You can start any week. Every session is one-on-one, so the time goes to your company and your numbers."
       ]
     },
     {
       "q": "What does the weekly commitment look like?",
       "a": [
-        "Two sessions a week: one group session with everyone in the program, and one private hour on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls."
+        "One or two private sessions a week on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls."
       ]
     },
     {
@@ -206,6 +206,96 @@
       "q": "How do I join?",
       "a": [
         "Apply by scheduling an intro call, where we get to know you, your business, your margin challenge, and decide together whether this program is the right fit for you."
+      ]
+    }
+  ],
+  "lean-ai-bottlenecks": [
+    {
+      "q": "Who is this program for?",
+      "a": [
+        "Mission-driven operators with a working business and operations that can't keep up. Work piles up, customers wait, and your team spends the day on workarounds. You want to find the real bottleneck and fix it without cutting what the company stands for.",
+        "You can start any week. Every session is one-on-one, so the time goes to your company and your numbers."
+      ]
+    },
+    {
+      "q": "What does the weekly commitment look like?",
+      "a": [
+        "One or two private sessions a week on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls."
+      ]
+    },
+    {
+      "q": "What is Lean AI?",
+      "a": [
+        "Lean AI is an MCP server, a small service you connect to your AI assistant. It adds a set of WayaFrames: A3 thinking, gap analysis, experiment design, and impact vs effort. You describe a problem in your own words, and the assistant runs the right method with you. You set it up in week one and keep it after the program."
+      ]
+    },
+    {
+      "q": "How is this different from just asking Claude or ChatGPT?",
+      "a": [
+        "On its own, a general assistant answers whatever you ask, and it will suggest fixes before anyone knows the cause. Lean AI gives it a method: pin down the problem with numbers, find the root cause with evidence, then test a fix. The program adds people who have done it: Na'ama and Vince built that method scaling Cheetah to $150M in revenue and 350+ employees."
+      ]
+    },
+    {
+      "q": "Who runs the sessions?",
+      "a": [
+        "Na'ama and Vince. Both are operators who have built, scaled, and rebuilt companies."
+      ]
+    },
+    {
+      "q": "What will I have by the end?",
+      "a": [
+        "A clear plan to fix your biggest bottleneck. A written A3 on the problem, root causes backed by data, a ranked list of fixes, and experiments with results. You also keep Lean AI in your assistant, so you can run the same method on the next problem without us."
+      ]
+    },
+    {
+      "q": "How do I join?",
+      "a": [
+        "Apply by scheduling an intro call, where we get to know you, your business, and what is slowing it down. Then we decide together whether this program is the right fit for you."
+      ]
+    }
+  ],
+  "lean-ai-growth": [
+    {
+      "q": "Who is this program for?",
+      "a": [
+        "Mission-driven operators with a working business where revenue growth has slowed or stalled. You have customers who pay, but growth is flat and it isn't clear why. You want to find what is holding growth back and fix it without cutting what the company stands for.",
+        "You can start any week. Every session is one-on-one, so the time goes to your company and your numbers."
+      ]
+    },
+    {
+      "q": "What does the weekly commitment look like?",
+      "a": [
+        "One or two private sessions a week on your company. Between sessions you pull numbers, run the frameworks in Lean AI, and run your experiments. Expect real work outside the calls."
+      ]
+    },
+    {
+      "q": "What is Lean AI?",
+      "a": [
+        "Lean AI is an MCP server, a small service you connect to your AI assistant. It adds a set of WayaFrames: A3 thinking, gap analysis, experiment design, and impact vs effort. You describe a problem in your own words, and the assistant runs the right method with you. You set it up in week one and keep it after the program."
+      ]
+    },
+    {
+      "q": "How is this different from just asking Claude or ChatGPT?",
+      "a": [
+        "On its own, a general assistant answers whatever you ask, and it will suggest fixes before anyone knows the cause. Lean AI gives it a method: pin down the problem with numbers, find the root cause with evidence, then test a fix. The program adds people who have done it: Na'ama and Vince built that method scaling Cheetah to $150M in revenue and 350+ employees."
+      ]
+    },
+    {
+      "q": "Who runs the sessions?",
+      "a": [
+        "Na'ama and Vince. Both are operators who have built, scaled, and rebuilt companies."
+      ]
+    },
+    {
+      "q": "What will I have by the end?",
+      "a": [
+        "A clear plan to grow. A written A3 on what is holding growth back, root causes backed by data, a ranked list of fixes, and experiments with results. You also keep Lean AI in your assistant, so you can run the same method on the next problem without us."
+      ]
+    },
+    {
+      "q": "How do I join?",
+      "a": [
+        "Apply by scheduling an intro call, where we get to know you, your business, and what is holding growth back. Then we decide together whether this program is the right fit for you."
       ]
     }
   ],
