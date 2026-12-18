@@ -129,6 +129,12 @@
   }
   .step p { font-family: var(--font-body); font-size: 15px; line-height: 1.55; color: var(--fg-2); }
 
+  /* ---------- Book first session ---------- */
+  .book-card { margin-top: 28px; background: var(--white); border: 1px solid var(--border-1); border-radius: 20px; box-shadow: var(--shadow-1); padding: 16px; }
+  .book-card iframe { width: 100%; min-height: 700px; border: 0; border-radius: 12px; display: block; }
+  .book-alt { margin-top: 16px; text-align: center; font-size: 14px; color: var(--fg-2); }
+  .book-alt a { color: var(--waya-rust); text-decoration: underline; text-underline-offset: 3px; }
+
   /* ---------- Setup CTA card ---------- */
   .setup-card {
     margin-top: 40px;
@@ -228,7 +234,27 @@
   </div>
   <div class="eyebrow">Welcome to the Product Market Fit Program</div>
   <h1>You're in, let's get started.</h1>
-  <p>Your seat is confirmed. Here is what happens between now and the first session — and how to get your Waya OS ready before we start.</p>
+  <p>Your seat is confirmed. Book your first session with Na'ama below, then get your Waya OS ready before we start.</p>
+</section>
+
+<!-- =============== BOOK FIRST SESSION =============== -->
+<section id="book">
+  <div class="container">
+    <div class="section-eyebrow">Start here</div>
+    <h2 class="section-title">Book your first session with Na'ama.</h2>
+    <p class="section-lead">Pick a time for your first one-on-one. Use the same email you paid with, so we can match the booking to your seat. Your welcome email follows with the date and a link to book your next sessions.</p>
+    <div class="book-card">
+      <!-- Na'ama's PMF calendar (pmf-workshop-naama). Booking here triggers the GHL workflow
+           "PMF – first session booked", which sends the welcome email with the session date. -->
+      <iframe
+          src="https://api.leadconnectorhq.com/widget/booking/cicBby9HBuGlVChoKHow"
+          id="cicBby9HBuGlVChoKHow_book"
+          data-utm-button="welcome_book_first_session"
+          scrolling="no"
+          title="Book your first session with Na'ama"></iframe>
+      <p class="book-alt">Calendar not loading? <a href="https://api.leadconnectorhq.com/widget/bookings/pmf-workshop-naama?utm_button=welcome_book_first_session">Open it in a new page</a>.</p>
+    </div>
+  </div>
 </section>
 
 <!-- =============== WHAT HAPPENS NEXT =============== -->
@@ -239,12 +265,12 @@
       <article class="step">
         <div class="n">1</div>
         <h3>Check your inbox</h3>
-        <p>A confirmation email is on its way with your receipt and everything you need to get oriented. If you do not see it, check spam.</p>
+        <p>Your payment receipt arrives right away. Once you book, your welcome email follows with your session date and everything you need to get oriented. If you do not see them, check spam.</p>
       </article>
       <article class="step">
         <div class="n">2</div>
-        <h3>Watch for a calendar invite</h3>
-        <p>You will get an invite to book your weekly group session and your private hour with Na'ama or Oren.</p>
+        <h3>Book your next sessions</h3>
+        <p>Your welcome email has a link to book your weekly sessions with Na'ama or Oren.</p>
       </article>
     </div>
   </div>
@@ -316,5 +342,6 @@
   </div>
 </footer>
 
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
 </html>
