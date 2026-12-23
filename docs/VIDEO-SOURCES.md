@@ -12,6 +12,8 @@ https://drive.google.com/drive/folders/1kTjHIVVmk2X1aG3_1A_YBGddvHVNTYZ9 (team a
 | `warehouse-quality` | `warehouse-quality-video*` | Drive: [`quality-check-video`](https://drive.google.com/drive/folders/1G-jI-vT9-bYULo0RVoypugzt4bAQYO5s) |
 | `post-acquisition-turnaround` | `post-acquisition-turnaround-video-skill*` | This repo: `docs/post-acquisition-turnaround-video/` |
 | `ap-automation-margin` | `restaurant-ap-margin*` | Not recorded here |
+| `planning-okrs` | `planning-okrs-video*` | Private repo: [`planning-okrs/` in `wayaframes/waya-videos`](https://github.com/wayaframes/waya-videos/tree/main/planning-okrs) |
+| `sole-supplier` | `sole-supplier-video*` | Private repo: [`sole-supplier/` in `wayaframes/waya-videos`](https://github.com/wayaframes/waya-videos/tree/main/sole-supplier) |
 | `lean-ai` (the `/lean-ai/` product page, not a case study) | `lean-ai-video*` | Private repo: [`lean-ai/` in `wayaframes/waya-videos`](https://github.com/wayaframes/waya-videos/tree/main/lean-ai) |
 
 Newer videos live in the private video repo `wayaframes/waya-videos`, one folder per page, instead of Drive. The
