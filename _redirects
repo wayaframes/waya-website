@@ -45,6 +45,17 @@
 /experiment-platform/    /experiment-platform/detail/     301
 /experiment-platform     /experiment-platform/detail/     301
 
+# Waya Pre OS subscription: the campaign URL uses a capital E (/Experiment-platform/...).
+# The page lives in the existing lowercase experiment-platform/ folder, because a second
+# folder differing only in case breaks checkouts on Windows and macOS. Static paths on
+# Pages are expected to match case-sensitively (verify on the staging preview), so these
+# 200 rewrites serve the page at the capitalised URL too, keeping the address bar and its
+# utm_* query string exactly as the visitor clicked it (a 301 could drop or alter them).
+/Experiment-platform/waya-os-subscription/           /experiment-platform/waya-os-subscription/           200
+/Experiment-platform/waya-os-subscription            /experiment-platform/waya-os-subscription/           200
+/Experiment-platform/waya-os-subscription/payment/   /experiment-platform/waya-os-subscription/payment/   200
+/Experiment-platform/waya-os-subscription/payment    /experiment-platform/waya-os-subscription/payment/   200
+
 # Internal files that live in the repo but must not be readable on the public
 # site. Cloudflare Pages has no exclude list without a build step, and its
 # _redirects rules are evaluated before static assets, so these send the
