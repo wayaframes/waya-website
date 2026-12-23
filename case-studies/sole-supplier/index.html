@@ -47,7 +47,7 @@
         "url": "https://www.wayaframes.com/assets/images/og/waya-og.jpg"
       },
       "datePublished": "2026-09-28",
-      "dateModified": "2026-10-23"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "BreadcrumbList",
@@ -92,7 +92,7 @@
         "scenario planning"
       ],
       "datePublished": "2026-09-28",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-23",
       "image": "https://www.wayaframes.com/assets/images/og/waya-og.jpg",
       "mainEntityOfPage": {
         "@id": "https://www.wayaframes.com/case-studies/sole-supplier/#webpage"
@@ -103,6 +103,23 @@
       "author": {
         "@id": "https://www.wayaframes.com/#organization"
       },
+      "publisher": {
+        "@id": "https://www.wayaframes.com/#organization"
+      },
+      "video": {
+        "@id": "https://www.wayaframes.com/case-studies/sole-supplier/#video"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.wayaframes.com/case-studies/sole-supplier/#video",
+      "name": "Replacing a sole supplier in 14 months",
+      "description": "How a food distributor replaced its only supplier in 14 months, building owned warehouses and direct sourcing while revenue grew from $75M to $155M.",
+      "thumbnailUrl": "https://www.wayaframes.com/assets/video/sole-supplier-video-poster.jpg",
+      "contentUrl": "https://www.wayaframes.com/assets/video/sole-supplier-video.mp4",
+      "uploadDate": "2026-12-23T00:00:00+00:00",
+      "duration": "PT1M49S",
+      "inLanguage": "en-US",
       "publisher": {
         "@id": "https://www.wayaframes.com/#organization"
       }
@@ -171,6 +188,32 @@
       <h1>Replacing a sole supplier in 14 months</h1>
       <p class="sub">Owned warehouses and direct sourcing, built while revenue grew from about $75M to $155M.</p>
     </div>
+  </div>
+</section>
+
+<!-- =============== VIDEO =============== -->
+<section class="case-video">
+  <div class="container">
+    <div class="video-wrap">
+      <video controls playsinline preload="metadata" poster="/assets/video/sole-supplier-video-poster.jpg" aria-label="Video: how Cheetah replaced its sole supplier in 14 months while revenue grew from $75M to $155M"
+        data-portrait-src="/assets/video/sole-supplier-video-portrait.mp4" data-portrait-poster="/assets/video/sole-supplier-video-portrait-poster.jpg">
+        <source src="/assets/video/sole-supplier-video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <script>
+    /* Phones held upright get the 1080x1920 cut; everything else keeps the landscape one. */
+    (function () {
+      var v = document.currentScript.parentNode.querySelector('video');
+      if (!window.matchMedia('(orientation: portrait) and (max-width: 700px)').matches) return;
+      v.poster = v.dataset.portraitPoster;
+      v.querySelector('source').src = v.dataset.portraitSrc;
+      v.parentNode.classList.add('vertical-cut');
+      v.load();
+    })();
+    </script>
+    <p style="text-align: center; margin-top: 32px;">
+      <a class="btn-rust" href="https://api.leadconnectorhq.com/widget/bookings/waya-consultation?utm_button=video">Schedule a Call</a>
+    </p>
   </div>
 </section>
 
