@@ -50,6 +50,7 @@
     "web": { "meaning": "Direct or organic visit to www.wayaframes.com with no inbound campaign", "status": "proposed", "used_with": "WAYA_ATTR_DEFAULTS on website pages", "note": "PROPOSED 2026-10-12: needed so a direct visitor still routes in GHL once website buttons stop hardcoding utm_medium." },
     "ref": { "meaning": "Personal link from a Waya team member", "status": "proposed", "used_with": "A link a worker sends one-to-one (DM, email, text)", "note": "PROPOSED 2026-11-04: utm_source=waya, utm_content=<person> (naama, vince, oren). Confirm this code." },
     "wfe": { "meaning": null, "status": "to_confirm", "used_with": null, "note": "In use somewhere; expansion never documented." },
+    "we":  { "meaning": "Warm email: a 1:1 email from a founder to someone they know", "status": "active", "used_with": "Founder personal email (Lean AI C1-2, Dec 2026)" },
     "social":      { "meaning": "Social organic (descriptive form)", "status": "retired", "retired_on": "2026-10-12", "note": "Superseded by 'so'." },
     "social_paid": { "meaning": "Social ads (descriptive form)", "status": "retired", "retired_on": "2026-10-12", "note": "Superseded by 'cpc'." },
     "email":       { "meaning": "Descriptive form, banned", "status": "retired", "retired_on": "2026-10-12", "note": "Use 'ghe' (proposed) or 'ce'." },
@@ -71,6 +72,7 @@
     { "placement": "Paid search or paid social ad", "context": "campaign", "source": "google|linkedin|meta", "medium": "cpc", "content_pattern": null, "root": "waya-consultation", "status": "proposed" },
     { "placement": "Quiz result email", "context": "campaign", "source": "ghl", "medium": "qre", "content_pattern": "^E[0-9]+V[A-Z]$", "root": "waya-consultation", "status": "proposed" },
     { "placement": "GHL workflow email", "context": "campaign", "source": "ghl", "medium": "ghe", "content_pattern": "^E[0-9]+V[A-Z]$", "root": "waya-consultation", "status": "proposed" },
+    { "placement": "Founder personal email", "context": "campaign", "source": "waya", "medium": "we", "content_pattern": null, "root": "ops-intro-call", "status": "active", "note": "Vince's own 1:1 emails to people he knows (Lean AI campaign C1-2). Declared intent, so it books his ops calendar. utm_content names the sender (vince), utm_term the campaign id (c1_2)." },
     { "placement": "Website product page button", "context": "website", "source": "wayaframes", "medium": "web", "content_pattern": null, "root": "product root_website from products", "status": "active", "note": "Buttons hardcode utm_button only. The engine fills the rest. For a direct visitor the engine writes utm_source=wayaframes_<landing page path>, e.g. wayaframes_experiment_platform_cohort, so the GHL opportunity source names the first page." }
   ],
 
