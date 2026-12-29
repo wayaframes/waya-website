@@ -253,6 +253,31 @@
           scrolling="no"
           title="Book your first session with Na'ama"></iframe>
       <p class="book-alt">Calendar not loading? <a href="https://api.leadconnectorhq.com/widget/bookings/pmf-workshop-naama?utm_button=welcome_book_first_session">Open it in a new page</a>.</p>
+      <script>
+        /* The GHL order form redirects here with the buyer's details in the address
+           (first_name, last_name, email, phone, set as merge fields in the form's
+           redirect URL). Copy them onto the calendar so the founder doesn't type
+           them twice, then drop them from the address bar so they aren't kept in
+           browser history or sent to analytics. */
+        (function () {
+          var keys = ['first_name', 'last_name', 'email', 'phone'];
+          var page = new URLSearchParams(location.search), found = {};
+          keys.forEach(function (k) { var v = page.get(k); if (v && v.indexOf('{{') === -1) found[k] = v; });
+          if (!Object.keys(found).length) return;
+          function add(url) {
+            var u = new URL(url);
+            Object.keys(found).forEach(function (k) { u.searchParams.set(k, found[k]); });
+            return u.toString();
+          }
+          var cal = document.getElementById('cicBby9HBuGlVChoKHow_book');
+          if (cal) cal.setAttribute('src', add(cal.getAttribute('src')));
+          var alt = document.querySelector('.book-alt a');
+          if (alt) alt.setAttribute('href', add(alt.getAttribute('href')));
+          keys.forEach(function (k) { page.delete(k); });
+          var rest = page.toString();
+          history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+        })();
+      </script>
     </div>
   </div>
 </section>

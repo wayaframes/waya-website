@@ -234,6 +234,14 @@ window.WAYA_CASES = {
         }
       ]
     },
+    video: {
+      "src": "/assets/video/planning-okrs-video.mp4",
+      "poster": "/assets/video/planning-okrs-video-poster.jpg",
+      "portrait": "/assets/video/planning-okrs-video-portrait.mp4",
+      "portraitPoster": "/assets/video/planning-okrs-video-portrait-poster.jpg",
+      "duration": "1:48",
+      "caption": "Watch how ARR went from $7.3M to $10M"
+    },
     headline: { label: "ARR", before: 7.3, after: 10, unit: "$M", fmtBefore: "$7.3M", fmtAfter: "~$10M", better: "up" },
     metrics: [
       { label: "Company goals", before: 7, after: 3, unit: "goals", fmtBefore: "6–7 unranked", fmtAfter: "3 objectives", better: "down" },
@@ -275,6 +283,14 @@ window.WAYA_CASES = {
           "fmtAfter": "owned warehouses and direct sourcing"
         }
       ]
+    },
+    video: {
+      "src": "/assets/video/sole-supplier-video.mp4",
+      "poster": "/assets/video/sole-supplier-video-poster.jpg",
+      "portrait": "/assets/video/sole-supplier-video-portrait.mp4",
+      "portraitPoster": "/assets/video/sole-supplier-video-portrait-poster.jpg",
+      "duration": "1:49",
+      "caption": "Watch how a company reinvented itself while revenue went from $75M to $155M"
     },
     headline: { label: "Annualized revenue", before: 75, after: 155, unit: "$M", fmtBefore: "~$75M", fmtAfter: "~$155M", better: "up" },
     metrics: [
