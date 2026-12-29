@@ -610,7 +610,7 @@
     {
       "q": "Is A3 thinking only for manufacturing?",
       "a": [
-        "No. It works on any problem with a measurable gap. Waya has used it on gross margin, working capital, support response time, and patient wait times in software, food distribution, and a hospital."
+        "No. It works on any problem with a measurable gap. Waya's founders have used it on gross margin, working capital, support response time, and patient wait times in software, food distribution, and a hospital."
       ]
     },
     {
@@ -620,61 +620,41 @@
       ]
     }
   ],
-  "methods-root-cause-analysis": [
+  "methods-gap-analysis": [
     {
-      "q": "What is a root cause?",
+      "q": "Is gap analysis the same as root cause analysis?",
       "a": [
-        "A root cause is the underlying reason a problem happens. It is the point in the chain of causes where a change would stop the problem from recurring, and where you have the ability to make that change. Causes above it in the chain are symptoms."
+        "Yes. They're two names for the same work, which is why this page uses both. \"Gap analysis\" starts from the number you're missing, and \"root cause analysis\" names what you're looking for. Both use tools like 5 Whys and the fishbone diagram."
       ]
     },
     {
-      "q": "How many times should you ask why?",
+      "q": "What is a root cause?",
       "a": [
-        "Five is a guide. Stop when you reach a cause that you can act on and whose removal would prevent the problem from returning. Some chains get there in three questions, and some take seven."
+        "A root cause is the underlying reason a problem happens. It's the point in the chain of causes where a change would stop the problem from coming back, and where you have the ability to make that change. Everything above it in the chain is a symptom."
       ]
     },
     {
       "q": "Can a problem have more than one root cause?",
       "a": [
-        "Yes, and most do. In a hospital GI suite Waya worked with, slow room turnover was one cause of a five-month wait and patients not being ready was another. Hitting the target meant fixing both. Work on the one or two causes with the largest effect first."
-      ]
-    },
-    {
-      "q": "Is human error a root cause?",
-      "a": [
-        "No. \"Someone made a mistake\" is where the analysis starts. Ask what in the process made the mistake easy to make or hard to catch. A root cause is something in the process, the information, or the system that you can change."
-      ]
-    },
-    {
-      "q": "Which tools are used for root cause analysis?",
-      "a": [
-        "The two most common are 5 Whys, for a problem inside one area, and the fishbone diagram, for a problem that crosses several teams. Pareto analysis ranks causes by frequency, and fault tree analysis maps the combinations of failures behind a safety or reliability event."
-      ]
-    }
-  ],
-  "methods-gap-analysis": [
-    {
-      "q": "What is the difference between gap analysis and root cause analysis?",
-      "a": [
-        "Root cause analysis is the part of a gap analysis that traces the causes. Gap analysis starts earlier: it first turns a vague complaint into a measured problem statement and chooses the right analysis method, then runs the root cause analysis."
+        "Yes, and most do. In a hospital GI suite Vince worked in before Waya, slow room turnover was one cause of a five-month wait and patients not being ready was another. Hitting the target meant fixing both. Start with the one or two causes with the largest effect."
       ]
     },
     {
       "q": "How long does a gap analysis take?",
       "a": [
-        "Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the method, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room."
+        "Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the tool, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room."
       ]
     },
     {
       "q": "Do you need data to do a gap analysis?",
       "a": [
-        "You need evidence, and in a small or fast-growing company direct observation counts. \"We compared several purchase orders with what should have been bought, and about one in ten was different\" is enough to start. Check the numbers that the conclusion depends on."
+        "You need evidence, and in a small or fast-growing company direct observation counts. \"We compared several purchase orders with what should have been bought, and about one in ten was different\" is enough to start. Check the numbers the conclusion depends on."
       ]
     },
     {
       "q": "What comes after a gap analysis?",
       "a": [
-        "Experiments. Each root cause becomes a hypothesis: if we change this, we expect that result. You test the change, measure the result against the target, and keep what works."
+        "Experiments. Each root cause becomes a hypothesis: if we change this, we expect that result. You test the change, measure it against the target, and keep what works."
       ]
     },
     {
@@ -713,6 +693,32 @@
       "q": "Can you use a fishbone diagram and 5 Whys together?",
       "a": [
         "Yes. Build the fishbone first to see the range of possible causes, then run 5 Whys down each bone that looks likely until you reach a cause you can act on."
+      ]
+    }
+  ],
+  "methods-five-whys": [
+    {
+      "q": "How many times should you ask why?",
+      "a": [
+        "Five is a guide. Stop when you reach a cause you can act on and whose removal would keep the problem from coming back. Some chains get there in three questions, and some take seven."
+      ]
+    },
+    {
+      "q": "Is human error a root cause?",
+      "a": [
+        "No. \"Someone made a mistake\" is where the analysis starts. Ask what in the process made the mistake easy to make or hard to catch. A root cause is something in the process, the information, or the system that you can change."
+      ]
+    },
+    {
+      "q": "When should you use a fishbone diagram instead of 5 Whys?",
+      "a": [
+        "When the problem crosses several teams and each one has its own theory. 5 Whys follows one chain of causes and works best inside one team or process."
+      ]
+    },
+    {
+      "q": "Who came up with 5 Whys?",
+      "a": [
+        "It comes from Toyota. It's usually credited to Sakichi Toyoda, and Taiichi Ohno made it part of the Toyota Production System."
       ]
     }
   ]
