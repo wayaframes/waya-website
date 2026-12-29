@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gap / Root Cause Analysis: What It Is, How It Works – Waya</title>
+<meta name="description" content="Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.">
+<link rel="canonical" href="https://www.wayaframes.com/methods/gap-analysis/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Waya">
+<meta property="og:title" content="Gap / Root Cause Analysis: What It Is, How It Works – Waya">
+<meta property="og:description" content="Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.">
+<meta property="og:url" content="https://www.wayaframes.com/methods/gap-analysis/">
+<meta property="og:image" content="https://www.wayaframes.com/assets/images/og/waya-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sage mountain range under a pale sky, the Waya hero image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gap / Root Cause Analysis: What It Is, How It Works – Waya">
+<meta name="twitter:description" content="Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.">
+<meta name="twitter:image" content="https://www.wayaframes.com/assets/images/og/waya-og.jpg">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/styles.css?v=31">
+<link rel="stylesheet" href="/assets/methods.css?v=1">
+<script>window.WAYA_ATTR_DEFAULTS = { utm_source: 'wayaframes', utm_medium: 'web', utm_campaign: 'leanai_direct_2026q4' };</script>
+<script defer src="/assets/analytics.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.wayaframes.com/methods/gap-analysis/#webpage",
+      "url": "https://www.wayaframes.com/methods/gap-analysis/",
+      "name": "Gap / Root Cause Analysis",
+      "description": "Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://www.wayaframes.com/#website"
+      },
+      "datePublished": "2026-11-17",
+      "dateModified": "2026-12-29"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.wayaframes.com/methods/gap-analysis/#article",
+      "headline": "Gap / Root Cause Analysis",
+      "description": "Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.",
+      "abstract": "A gap / root cause analysis is the discipline to measure before you move. You document what is actually happening right now, compare it with where you need to be, and trace the gap back to its root causes before you fix anything. The two main tools are 5 Whys and the fishbone diagram.",
+      "articleSection": "Methods",
+      "inLanguage": "en-US",
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Gap analysis",
+        "alternateName": "Root cause analysis",
+        "description": "A method for finding why a result falls short of its target: measure the current state, then trace the gap to root causes that can be changed."
+      },
+      "keywords": [
+        "gap analysis",
+        "root cause analysis",
+        "problem statement",
+        "5 Whys",
+        "fishbone diagram",
+        "A3 thinking",
+        "Lean"
+      ],
+      "datePublished": "2026-11-17",
+      "dateModified": "2026-12-29",
+      "image": "https://www.wayaframes.com/assets/images/og/waya-og.jpg",
+      "mainEntityOfPage": {
+        "@id": "https://www.wayaframes.com/methods/gap-analysis/#webpage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Vincent Matranga",
+        "jobTitle": "Co-Founder",
+        "url": "https://www.wayaframes.com/about-us/",
+        "sameAs": "https://www.linkedin.com/in/vincent-matranga-84899811/",
+        "worksFor": {
+          "@id": "https://www.wayaframes.com/#organization"
+        }
+      },
+      "publisher": {
+        "@id": "https://www.wayaframes.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.wayaframes.com/methods/gap-analysis/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is gap analysis the same as root cause analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. They're two names for the same work, which is why this page uses both. \"Gap analysis\" starts from the number you're missing, and \"root cause analysis\" names what you're looking for. Both use tools like 5 Whys and the fishbone diagram."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a root cause?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A root cause is the underlying reason a problem happens. It's the point in the chain of causes where a change would stop the problem from coming back, and where you have the ability to make that change. Everything above it in the chain is a symptom."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a problem have more than one root cause?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and most do. In a hospital GI suite Vince worked in before Waya, slow room turnover was one cause of a five-month wait and patients not being ready was another. Hitting the target meant fixing both. Start with the one or two causes with the largest effect."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a gap analysis take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the tool, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you need data to do a gap analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You need evidence, and in a small or fast-growing company direct observation counts. \"We compared several purchase orders with what should have been bought, and about one in ten was different\" is enough to start. Check the numbers the conclusion depends on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What comes after a gap analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Experiments. Each root cause becomes a hypothesis: if we change this, we expect that result. You test the change, measure it against the target, and keep what works."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is gap analysis the same as a SWOT analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A SWOT analysis lists strengths, weaknesses, opportunities, and threats to inform strategy. A gap analysis starts from one measured shortfall and finds its causes."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" aria-label="Waya home">
+      <img class="nav-logo" src="/assets/logos/waya-logo-charcoal-transparent.png" width="104" height="30" alt="Waya">
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about-us/">About Us</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+          Case Studies
+          <svg class="nav-caret" viewBox="0 0 12 8" xmlns="http://www.w3.org/2000/svg"><path d="M1 1l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="/case-studies/improving-margins/">Improving Margins</a>
+          <a href="/case-studies/scaling/">Scaling</a>
+          <a href="/case-studies/improving-customer-outcomes/">Improving Customer Outcomes</a>
+          <a href="/case-studies/">All case studies</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+          Programs
+          <svg class="nav-caret" viewBox="0 0 12 8" xmlns="http://www.w3.org/2000/svg"><path d="M1 1l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="/scale-up-program/">Scale Up Program</a>
+          <a href="/experiment-platform/cohort/">12 Weeks to PMF</a>
+          <a href="/lean-ai/cohort/">8 Weeks to Higher Margins</a>
+        </div>
+      </div>
+      <a class="btn-rust" href="https://api.leadconnectorhq.com/widget/bookings/ops-intro-call?utm_button=nav">Schedule a Call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- =============== HERO =============== -->
+<section class="hero compact" style="background-image: url('/assets/images/hero/mountain-mustard-header.jpg');">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <p class="eyebrow">Methods &middot; Lean problem solving</p>
+      <h1>Gap / Root Cause Analysis</h1>
+      <p class="sub">A gap / root cause analysis finds why you're missing a target, so the fix goes after the cause and the problem stays fixed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =============== ARTICLE =============== -->
+<section class="method">
+  <div class="container">
+    <article>
+      <p class="method-byline">By <a href="/about-us/">Vincent Matranga</a>, co-founder of Waya &middot; Updated <time datetime="2026-12-29">December 29, 2026</time></p>
+
+      <p class="method-answer">A gap / root cause analysis is the discipline to measure before you move. You document what is actually happening right now, compare it with where you need to be, and trace the gap back to its root causes before you fix anything. The two main tools are 5 Whys and the fishbone diagram.</p>
+
+      <h2>What is gap / root cause analysis?</h2>
+      <p>A gap analysis starts from a number you're missing, like a 20% margin against a plan of 50%, and works out why. The gap is the distance between where you are and where you need to be.</p>
+      <p>It's the diagnosis step of <a href="/methods/a3-thinking/">A3 thinking</a>: understand the current state, find the gaps between where you are and where you need to be, then fix the biggest one with the team.</p>
+
+      <h2>What is a root cause?</h2>
+      <p>A symptom is what you see: late deliveries, a falling margin, a long queue. A root cause is the reason behind it that you can change, and whose removal stops the symptom from coming back.</p>
+      <p>Most fixes go after symptoms. The number improves for a month, then the problem comes back because the cause is still there. In the Cheetah turnaround below, the symptoms were on the warehouse floor and the cause was in the system configuration, two layers upstream.</p>
+
+      <h2>When should you use gap / root cause analysis?</h2>
+      <p>Use it when a result is off target and nobody can yet say why in a way the rest of the team accepts. Typical cases:</p>
+      <ul>
+        <li>The same problem has been fixed before and has come back.</li>
+        <li>A number is off target and the explanations are opinions.</li>
+        <li>The explanation on offer is a person or a team, with no account of why it happened.</li>
+        <li>The problem is described as a missing solution: "we need better training".</li>
+        <li>You're about to spend money on a fix.</li>
+      </ul>
+      <p>Skip it when the cause is plain and the fix is cheap.</p>
+
+      <h2>How does a gap analysis work?</h2>
+      <p>Start with the current state: what is actually happening right now, measured and documented. Write the problem down with a number and a date. Then trace the gap back, cause by cause, with evidence for each link, until you reach something you can change. Pick the biggest gap and fix it with the team.</p>
+
+      <h2>What makes a good problem statement?</h2>
+      <p>A good problem statement describes what is happening in terms anyone could check: what happens, how often, what it costs, and since when. It leaves out the solution and the blame. "We need better training" is a solution. "New employees take three weeks longer than planned to reach their targets" is a problem you can analyze.</p>
+      <p>Vince wrote about the pull to reach for a fix before the problem is scoped in <a href="https://vincematranga.substack.com/p/tools-dont-fix-operations" rel="noopener noreferrer">Tools don't fix operations</a>, on his Substack.</p>
+
+      <h2 id="tools">Which tools does a gap analysis use?</h2>
+      <p>The tool depends mostly on where the problem lives.</p>
+      <ul>
+        <li><strong><a href="/methods/five-whys/">5 Whys</a></strong>, for a problem inside one team or process. Keep asking why until you reach a cause you can change, and back each answer with something you've seen or measured.</li>
+        <li><strong><a href="/methods/fishbone-diagram/">Fishbone diagram</a></strong>, for a problem that crosses teams, where each team has its own theory. It lays out the possible causes by category so the group can check the likely ones.</li>
+      </ul>
+
+      <h2>What does a gap analysis look like? A worked example</h2>
+      <p>This example comes from Cheetah, the food distributor Waya's founders ran, after it acquired three regional distributors. The full account, with a short video, is in the case study <a href="/case-studies/post-acquisition-turnaround/">A post-acquisition turnaround</a>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Stage</th><th scope="col">What happened</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">The gap</th><td>Fill rate fell to about 75%. Shrink ran at 17&ndash;18% for the month. On-time delivery fell as low as 24%, and about 22% of orders shipped with an error. The operation was burning about $1M a month in contribution margin.</td></tr>
+            <tr><th scope="row">The first explanation</th><td>The warehouse crews.</td></tr>
+            <tr><th scope="row">What the gap analysis found</th><td>The warehouse had been physically rebuilt, with new racking, a new freezer, and hundreds of new locations, and the warehouse management system's logic was never updated. Replenishment sent product to slots too small to hold it and scattered single items across as many as 886 locations. There had also been no full inventory count of the acquired businesses.</td></tr>
+            <tr><th scope="row">The fixes</th><td>Two tracks at once. Daily manual triage to clear the backlog. A rebuilt slotting model in the system, re-zoning to the new racking, and barcode scanning with hard stops, written into daily standard work.</td></tr>
+            <tr><th scope="row">The result</th><td>Shrink fell to about 2%. Fill rate rose above 99%. On-time delivery rose to about 90%. Orders with an error fell to about 3%. The operation was profitable by October 2023.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The team's gap analysis put it plainly: "Labor will be cleaning things up, as the system creates the exact same mess again." Vince tells this story from the warehouse floor in <a href="https://vincematranga.substack.com/p/the-methodology-that-saved-me-from" rel="noopener noreferrer">The Methodology That Saved Me From Myself</a>, on his Substack.</p>
+
+      <h2>What mistakes do teams make in gap analysis?</h2>
+      <ul>
+        <li><strong>Trusting your pattern recognition.</strong> Experience tells you what's broken before you've looked. Measure the current state anyway, especially when you think you already know the answer.</li>
+        <li><strong>Throwing labor at the symptom.</strong> More people cleaning up a mess the system keeps recreating is a treadmill: you spend money to stand still.</li>
+        <li><strong>Asking what should be happening too early.</strong> That question invites solutions. Stay with what is happening until the problem statement is settled.</li>
+        <li><strong>Splitting one process into several problems.</strong> Receiving, updating, and tracking a ticket is one flow. Analyze it as one.</li>
+        <li><strong>Fixing every cause at once.</strong> Five root causes don't need five projects. Start with the one or two that account for most of the gap.</li>
+      </ul>
+
+      <h2>How do you run a gap analysis in a small company?</h2>
+      <p>A small company can run a gap analysis in about an hour with the people who do the work, and can hold a lighter standard of evidence than a large one.</p>
+      <ul>
+        <li><strong>Observation is evidence.</strong> You may not have a dashboard. Ten recent tickets, read one by one, are enough to support a link in the chain.</li>
+        <li><strong>Go and look.</strong> Watch the work where it happens before you trust the report. Data is always missing color.</li>
+        <li><strong>Stop when you can act.</strong> You're done when the cause is clear enough to test a fix.</li>
+      </ul>
+
+      <h2>Can an AI assistant run a gap analysis?</h2>
+      <p>An AI assistant can facilitate a gap analysis, and the problem statement is where it helps most. A general assistant takes "we need better training" and starts designing the training. Given the method, it asks what gap the training would close, turns the answer into a problem statement, and keeps asking why until the cause is one you can act on. How far it can go depends on the data it can reach, what you give it, and the judgment calls only a person can make.</p>
+      <p><a href="/lean-ai/">Lean AI</a> is Waya's MCP server that runs gap analysis this way inside Claude, with 5 Whys and fishbone sessions. The observations and the numbers still come from you. There is a short demo video on the Lean AI page.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Is gap analysis the same as root cause analysis?</summary>
+          <div class="answer"><p>Yes. They're two names for the same work, which is why this page uses both. "Gap analysis" starts from the number you're missing, and "root cause analysis" names what you're looking for. Both use tools like 5 Whys and the fishbone diagram.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What is a root cause?</summary>
+          <div class="answer"><p>A root cause is the underlying reason a problem happens. It's the point in the chain of causes where a change would stop the problem from coming back, and where you have the ability to make that change. Everything above it in the chain is a symptom.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can a problem have more than one root cause?</summary>
+          <div class="answer"><p>Yes, and most do. In a hospital GI suite Vince worked in before Waya, slow room turnover was one cause of a five-month wait and patients not being ready was another. Hitting the target meant fixing both. Start with the one or two causes with the largest effect.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How long does a gap analysis take?</summary>
+          <div class="answer"><p>Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the tool, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you need data to do a gap analysis?</summary>
+          <div class="answer"><p>You need evidence, and in a small or fast-growing company direct observation counts. "We compared several purchase orders with what should have been bought, and about one in ten was different" is enough to start. Check the numbers the conclusion depends on.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What comes after a gap analysis?</summary>
+          <div class="answer"><p>Experiments. Each root cause becomes a hypothesis: if we change this, we expect that result. You test the change, measure it against the target, and keep what works.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is gap analysis the same as a SWOT analysis?</summary>
+          <div class="answer"><p>No. A SWOT analysis lists strengths, weaknesses, opportunities, and threats to inform strategy. A gap analysis starts from one measured shortfall and finds its causes.</p></div>
+        </details>
+      </div>
+
+      <h2>Related methods</h2>
+      <ul>
+        <li><a href="/methods/a3-thinking/">A3 thinking</a>: the seven-box method that frames the whole problem, from background to what was learned.</li>
+        <li><a href="/methods/five-whys/">5 Whys</a>: asking why until you reach a cause you can change.</li>
+        <li><a href="/methods/fishbone-diagram/">Fishbone diagram</a>: sorting the possible causes of a cross-team problem into categories.</li>
+        <li><a href="/methods/">All Lean methods</a></li>
+      </ul>
+
+      <h2>Sources and further reading</h2>
+      <ul>
+        <li>Mike Rother, <cite>Toyota Kata: Managing People for Improvement, Adaptiveness, and Superior Results</cite>. McGraw-Hill, 2009.</li>
+        <li>John Shook, <cite>Managing to Learn: Using the A3 Management Process to Solve Problems, Gain Agreement, Mentor, and Lead</cite>. Lean Enterprise Institute, 2008.</li>
+        <li>American Society for Quality, <a href="https://asq.org/quality-resources/root-cause-analysis" rel="noopener noreferrer">What is Root Cause Analysis?</a></li>
+        <li>From Vince's Substack: <a href="https://vincematranga.substack.com/p/the-methodology-that-saved-me-from" rel="noopener noreferrer">The Methodology That Saved Me From Myself</a> and <a href="https://vincematranga.substack.com/p/tools-dont-fix-operations" rel="noopener noreferrer">Tools don't fix operations</a>.</li>
+        <li>Case studies that used gap analysis: <a href="/case-studies/post-acquisition-turnaround/">A post-acquisition turnaround</a> and <a href="/case-studies/cash-float/">Cutting the cash float 90%</a>.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- =============== FINAL CTA =============== -->
+<section id="book" class="final-cta">
+  <h2>Know the number is off, and not sure why?</h2>
+  <p>Run a gap analysis on it yourself with Lean AI, or talk to us about working through it together.</p>
+  <div class="section-cta" style="margin-top: 40px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
+    <a class="btn-rust" style="padding: 16px 30px; font-size: 15px;" href="https://api.leadconnectorhq.com/widget/bookings/ops-intro-call?utm_button=final_cta">Schedule a Call</a>
+    <a class="btn-ghost-dark" style="padding: 16px 30px; font-size: 15px;" href="/lean-ai/">See Lean AI</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <a href="/">
+        <img class="footer-logo" src="/assets/logos/waya-logo-cream.png" width="125" height="36" loading="lazy" alt="Waya">
+      </a>
+      <p class="foot-tag">"We have walked the path, faced the storms, and know how critical a guide can be."</p>
+    </div>
+    <div>
+      <p class="foot-heading">About Us</p>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about-us/">About Us</a></li>
+        <li><a href="/methods/">Lean Methods</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-heading">Programs</p>
+      <ul>
+        <li><a href="/scale-up-program/">Scale Up Program</a></li>
+        <li><a href="/experiment-platform/cohort/">12 Weeks to PMF</a></li>
+        <li><a href="/lean-ai/cohort/">8 Weeks to Higher Margins</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-heading">Case Studies</p>
+      <ul>
+        <li><a href="/case-studies/improving-margins/">Improving Margins</a></li>
+        <li><a href="/case-studies/scaling/">Scaling</a></li>
+        <li><a href="/case-studies/improving-customer-outcomes/">Improving Customer Outcomes</a></li>
+        <li><a href="/case-studies/">All case studies</a></li>
+      </ul>
+    </div>
+    <div>
+      <a class="btn-rust" style="margin-bottom: 24px; white-space: nowrap;" href="https://api.leadconnectorhq.com/widget/bookings/ops-intro-call?utm_button=footer">Schedule a Call</a>
+      <div class="social-row">
+        <a href="https://www.linkedin.com/in/naamamoran/" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@Waya-Frames" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <nav class="foot-legal" aria-label="Legal">
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/terms-of-service/">Terms of Service</a>
+      <a href="/data-handling/">How We Handle Your Data</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <p>© Copyright 2026 – Waterbear LLC – All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="/assets/nav.js?v=6" defer></script>
+</body>
+</html>

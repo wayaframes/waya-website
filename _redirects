@@ -64,3 +64,7 @@
 /solutions/scaling-through-change/   /case-studies/scaling/                      301
 /solutions/faster-service            /case-studies/improving-customer-outcomes/  301
 /solutions/faster-service/           /case-studies/improving-customer-outcomes/  301
+
+# Root cause analysis merged into gap analysis (301)
+/methods/root-cause-analysis/   /methods/gap-analysis/   301
+/methods/root-cause-analysis    /methods/gap-analysis/   301
