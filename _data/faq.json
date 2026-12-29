@@ -624,7 +624,7 @@
     {
       "q": "Is gap analysis the same as root cause analysis?",
       "a": [
-        "In practice, yes. Both find why a problem happens, and both use tools like 5 Whys and the fishbone diagram. We call it gap analysis because it starts from a number: the gap between where you are and where you need to be."
+        "Yes. They're two names for the same work, which is why this page uses both. \"Gap analysis\" starts from the number you're missing, and \"root cause analysis\" names what you're looking for. Both use tools like 5 Whys and the fishbone diagram."
       ]
     },
     {

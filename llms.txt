@@ -25,7 +25,7 @@
   - [Cutting a 5-Month Patient Wait to 2](https://www.wayaframes.com/case-studies/hospital-patient-wait/): How a regional hospital GI suite cut the wait for a procedure from 5 months to 2 with faster room turnover and better pre-op readiness.
 - [Lean Methods: A3, Gap Analysis, Root Cause, Fishbone](https://www.wayaframes.com/methods/): How Waya solves operating problems with Lean methods: A3 thinking, gap analysis, root cause analysis, and fishbone diagrams, each shown on a real case study.
   - [A3 Thinking: What It Is and How to Run One](https://www.wayaframes.com/methods/a3-thinking/): A3 thinking is a seven-step problem-solving method from Toyota. What it is, the steps, a worked example with real numbers, and how a small company runs one.
-  - [Gap Analysis: Finding the Root Cause of a Problem](https://www.wayaframes.com/methods/gap-analysis/): A gap analysis finds why you're missing a target and traces it to the root cause. When to use it, the tools, and a worked example from Cheetah.
+  - [Gap / Root Cause Analysis: What It Is, How It Works](https://www.wayaframes.com/methods/gap-analysis/): Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.
   - [5 Whys: Getting to the Root Cause of a Problem](https://www.wayaframes.com/methods/five-whys/): 5 Whys keeps asking why a problem happens until it reaches a cause you can change. When to use it, common mistakes, and a hospital example.
   - [Fishbone Diagram: What It Is and How to Build One](https://www.wayaframes.com/methods/fishbone-diagram/): A fishbone (Ishikawa) diagram sorts the possible causes of a problem into categories. How it works, which categories to use, and a worked example.
 - [Lean AI](https://www.wayaframes.com/lean-ai/): Lean AI is an MCP server that puts Lean problem solving inside your AI assistant: define the gap, find the root causes, and test a fix with A3 thinking.
@@ -392,12 +392,12 @@ A: No. It works on any problem with a measurable gap. Waya has used it on gross 
 
 A: An AI assistant can facilitate one. It asks the questions in order, pushes back on solutions offered before a cause is found, and writes up the result. It cannot supply your numbers or observe your process. Lean AI, Waya's MCP server, runs A3 thinking this way inside Claude.
 
-### Gap Analysis: Finding the Root Cause of a Problem
+### Gap / Root Cause Analysis: What It Is, How It Works
 Source: https://www.wayaframes.com/methods/gap-analysis/
 
 **Q: Is gap analysis the same as root cause analysis?**
 
-A: In practice, yes. Both find why a problem happens, and both use tools like 5 Whys and the fishbone diagram. We call it gap analysis because it starts from a number: the gap between where you are and where you need to be.
+A: Yes. They're two names for the same work, which is why this page uses both. "Gap analysis" starts from the number you're missing, and "root cause analysis" names what you're looking for. Both use tools like 5 Whys and the fishbone diagram.
 
 **Q: What is a root cause?**
 
