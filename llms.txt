@@ -25,8 +25,7 @@
   - [Cutting a 5-Month Patient Wait to 2](https://www.wayaframes.com/case-studies/hospital-patient-wait/): How a regional hospital GI suite cut the wait for a procedure from 5 months to 2 with faster room turnover and better pre-op readiness.
 - [Lean Methods: A3, Gap Analysis, Root Cause, Fishbone](https://www.wayaframes.com/methods/): How Waya solves operating problems with Lean methods: A3 thinking, gap analysis, root cause analysis, and fishbone diagrams, each shown on a real case study.
   - [A3 Thinking: What It Is and How to Run One](https://www.wayaframes.com/methods/a3-thinking/): A3 thinking is a seven-step problem-solving method from Toyota. What it is, the steps, a worked example with real numbers, and how a small company runs one.
-  - [Root Cause Analysis: How to Find the Real Cause](https://www.wayaframes.com/methods/root-cause-analysis/): Root cause analysis traces a problem to the cause that stops it coming back. How it works, when to use 5 Whys or a fishbone, and a worked hospital example.
-  - [Gap Analysis: What It Is and How to Do One](https://www.wayaframes.com/methods/gap-analysis/): Gap analysis compares a current result with its target and finds the causes of the difference. How it works, a good problem statement, and a worked example.
+  - [Gap Analysis and Root Cause Analysis Explained](https://www.wayaframes.com/methods/gap-analysis/): Gap analysis, also called root cause analysis, finds why a result falls short of its target. How it works, the tools it uses, and two worked examples.
   - [Fishbone Diagram: What It Is and How to Build One](https://www.wayaframes.com/methods/fishbone-diagram/): A fishbone (Ishikawa) diagram sorts the possible causes of a problem into categories. How it works, which categories to use, and a worked example.
 - [Lean AI](https://www.wayaframes.com/lean-ai/): Lean AI is an MCP server that puts Lean problem solving inside your AI assistant: define the gap, find the root causes, and test a fix with A3 thinking.
 - [Set Up Lean AI](https://www.wayaframes.com/lean-ai/setup/): Install the Waya MCP in Claude in about five minutes. Choose your variant, Claude plan, and environment, then connect the WayaFrames to your AI assistant.
@@ -392,8 +391,12 @@ A: No. It works on any problem with a measurable gap. Waya has used it on gross 
 
 A: An AI assistant can facilitate one. It asks the questions in order, pushes back on solutions offered before a cause is found, and writes up the result. It cannot supply your numbers or observe your process. Lean AI, Waya's MCP server, runs A3 thinking this way inside Claude.
 
-### Root Cause Analysis: How to Find the Real Cause
-Source: https://www.wayaframes.com/methods/root-cause-analysis/
+### Gap Analysis and Root Cause Analysis Explained
+Source: https://www.wayaframes.com/methods/gap-analysis/
+
+**Q: Is gap analysis the same as root cause analysis?**
+
+A: In Lean problem solving, yes. Both find why a problem happens. "Gap analysis" names the starting point, a measured shortfall against a target. "Root cause analysis" names the end point, the cause. They use the same tools, such as 5 Whys and the fishbone diagram.
 
 **Q: What is a root cause?**
 
@@ -411,20 +414,9 @@ A: Yes, and most do. In a hospital GI suite Waya worked with, slow room turnover
 
 A: No. "Someone made a mistake" is where the analysis starts. Ask what in the process made the mistake easy to make or hard to catch. A root cause is something in the process, the information, or the system that you can change.
 
-**Q: Which tools are used for root cause analysis?**
-
-A: The two most common are 5 Whys, for a problem inside one area, and the fishbone diagram, for a problem that crosses several teams. Pareto analysis ranks causes by frequency, and fault tree analysis maps the combinations of failures behind a safety or reliability event.
-
-### Gap Analysis: What It Is and How to Do One
-Source: https://www.wayaframes.com/methods/gap-analysis/
-
-**Q: What is the difference between gap analysis and root cause analysis?**
-
-A: Root cause analysis is the part of a gap analysis that traces the causes. Gap analysis starts earlier: it first turns a vague complaint into a measured problem statement and chooses the right analysis method, then runs the root cause analysis.
-
 **Q: How long does a gap analysis take?**
 
-A: Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the method, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room.
+A: Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the tool, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room.
 
 **Q: Do you need data to do a gap analysis?**
 

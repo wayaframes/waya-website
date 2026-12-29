@@ -620,7 +620,13 @@
       ]
     }
   ],
-  "methods-root-cause-analysis": [
+  "methods-gap-analysis": [
+    {
+      "q": "Is gap analysis the same as root cause analysis?",
+      "a": [
+        "In Lean problem solving, yes. Both find why a problem happens. \"Gap analysis\" names the starting point, a measured shortfall against a target. \"Root cause analysis\" names the end point, the cause. They use the same tools, such as 5 Whys and the fishbone diagram."
+      ]
+    },
     {
       "q": "What is a root cause?",
       "a": [
@@ -646,23 +652,9 @@
       ]
     },
     {
-      "q": "Which tools are used for root cause analysis?",
-      "a": [
-        "The two most common are 5 Whys, for a problem inside one area, and the fishbone diagram, for a problem that crosses several teams. Pareto analysis ranks causes by frequency, and fault tree analysis maps the combinations of failures behind a safety or reliability event."
-      ]
-    }
-  ],
-  "methods-gap-analysis": [
-    {
-      "q": "What is the difference between gap analysis and root cause analysis?",
-      "a": [
-        "Root cause analysis is the part of a gap analysis that traces the causes. Gap analysis starts earlier: it first turns a vague complaint into a measured problem statement and chooses the right analysis method, then runs the root cause analysis."
-      ]
-    },
-    {
       "q": "How long does a gap analysis take?",
       "a": [
-        "Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the method, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room."
+        "Between 45 and 90 minutes for most problems: about 20 minutes to state the problem, 10 to choose the tool, and the rest to trace the causes. A problem that crosses several teams takes longer because more people need to be in the room."
       ]
     },
     {

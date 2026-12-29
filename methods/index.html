@@ -50,7 +50,7 @@
         "@id": "https://www.wayaframes.com/methods/#methods"
       },
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-19"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "BreadcrumbList",
@@ -90,12 +90,6 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Root Cause Analysis",
-          "url": "https://www.wayaframes.com/methods/root-cause-analysis/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
           "name": "Fishbone Diagram",
           "url": "https://www.wayaframes.com/methods/fishbone-diagram/"
         }
@@ -160,20 +154,21 @@
 <section class="method">
   <div class="container">
     <article>
-      <p class="method-crumb"><a href="/">Home</a> &rsaquo; Methods</p>
-
       <p class="method-answer">Waya's methods come from Lean problem solving, developed at Toyota. They share one idea: observe the problem, diagnose its cause with evidence, and treat the fix as a test. Each page below explains one method, when to use it, and shows it on a real Waya case study.</p>
 
       <h2>The methods</h2>
       <ul>
         <li><a href="/methods/a3-thinking/">A3 thinking</a>: the seven-box method that frames a whole problem, from the background to what was learned. Example: <a href="/case-studies/ap-automation-margin/">From 20% to 70% gross margin</a>.</li>
-        <li><a href="/methods/gap-analysis/">Gap analysis</a>: turning a complaint into a measured problem and finding why the gap exists. Example: <a href="/case-studies/post-acquisition-turnaround/">A post-acquisition turnaround</a>.</li>
-        <li><a href="/methods/root-cause-analysis/">Root cause analysis</a>: tracing a problem back to the cause that stops it coming back, often with 5 Whys. Example: <a href="/case-studies/hospital-patient-wait/">Cutting a 5-month patient wait to 2</a>.</li>
-        <li><a href="/methods/fishbone-diagram/">Fishbone diagram</a>: sorting the possible causes of a cross-team problem into categories. Example: <a href="/case-studies/customer-support/">From a 22-hour to a 6-minute support response</a>.</li>
+        <li><a href="/methods/gap-analysis/">Gap analysis</a>, also called root cause analysis: turning a complaint into a measured problem and finding why the gap exists. Examples: <a href="/case-studies/post-acquisition-turnaround/">A post-acquisition turnaround</a> and <a href="/case-studies/hospital-patient-wait/">Cutting a 5-month patient wait to 2</a>. The tools it uses:
+          <ul>
+            <li><a href="/methods/gap-analysis/#five-whys">5 Whys</a>: following one chain of causes inside a team or process.</li>
+            <li><a href="/methods/fishbone-diagram/">Fishbone diagram</a>: sorting the possible causes of a cross-team problem into categories. Example: <a href="/case-studies/customer-support/">From a 22-hour to a 6-minute support response</a>.</li>
+          </ul>
+        </li>
       </ul>
 
       <h2>How do the methods fit together?</h2>
-      <p>A3 thinking is the frame. Its fourth box is a gap analysis, and a gap analysis ends in a root cause analysis: 5 Whys for a problem inside one area, a fishbone diagram for one that crosses teams. The fix that follows is written as an experiment and measured against the target.</p>
+      <p>A3 thinking is the frame. Different tools help carry out its stages: 5 Whys, a fishbone diagram, or a process at a glance to find the root cause, and an experiment to test each fix against the target.</p>
 
       <h2>Can an AI assistant run these methods?</h2>
       <p>An AI assistant can facilitate them. It cannot observe your operation or supply your numbers. <a href="/lean-ai/">Lean AI</a> is Waya's MCP server that runs A3 thinking, gap analysis, experiment design, and impact vs effort inside Claude. There is a short demo video on the Lean AI page.</p>
