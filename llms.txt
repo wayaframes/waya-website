@@ -386,7 +386,7 @@ A: It depends on the problem. A clear problem with an identifiable cause takes 1
 
 **Q: Is A3 thinking only for manufacturing?**
 
-A: No. It works on any problem with a measurable gap. Waya has used it on gross margin, working capital, support response time, and patient wait times in software, food distribution, and a hospital.
+A: No. It works on any problem with a measurable gap. Waya's founders have used it on gross margin, working capital, support response time, and patient wait times in software, food distribution, and a hospital.
 
 **Q: Can an AI assistant run an A3?**
 
@@ -405,7 +405,7 @@ A: A root cause is the underlying reason a problem happens. It's the point in th
 
 **Q: Can a problem have more than one root cause?**
 
-A: Yes, and most do. In a hospital GI suite Waya worked with, slow room turnover was one cause of a five-month wait and patients not being ready was another. Hitting the target meant fixing both. Start with the one or two causes with the largest effect.
+A: Yes, and most do. In a hospital GI suite Vince worked in before Waya, slow room turnover was one cause of a five-month wait and patients not being ready was another. Hitting the target meant fixing both. Start with the one or two causes with the largest effect.
 
 **Q: How long does a gap analysis take?**
 
