@@ -120,3 +120,19 @@
   .method-family { grid-template-columns: 1fr; }
   .method-map ul { margin-top: 20px; padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--border-1); }
 }
+
+/* Tables whose row labels are phrases, so they wrap instead of pushing the other columns out. */
+.method table.wrap tbody th { white-space: normal; }
+/* Five-column SIPOC and swim lane tables */
+.method table.sipoc, .method table.lanes { min-width: 760px; font-size: 14.5px; }
+.method table.sipoc td { width: 20%; }
+.method table.sipoc td + td, .method table.lanes td { border-left: 1px solid var(--border-1); }
+.method table.sipoc ul { margin-top: 0; padding-left: 16px; }
+.method table.sipoc li { font-size: 14.5px; line-height: 1.45; }
+.method table.sipoc li + li { margin-top: 6px; }
+.method table.lanes td { width: 21%; }
+
+/* Photos inside an article */
+.method-photo { margin: 24px 0 0; padding: 14px 14px 12px; background: var(--white); border: 1px solid var(--border-1); border-radius: 14px; }
+.method-photo img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.method-photo figcaption { margin-top: 10px; text-align: center; font-size: 14px; color: var(--fg-2); }

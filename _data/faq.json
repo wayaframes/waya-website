@@ -889,5 +889,229 @@
         "Stuart Pugh, a British engineering professor. He presented it in a 1981 paper called Concept Selection: A Method That Works, and called the wider process controlled convergence."
       ]
     }
+  ],
+  "methods-kaizen": [
+    {
+      "q": "What does Kaizen mean?",
+      "a": [
+        "Kaizen is a Japanese word for improvement. In Lean, it means improving a process that already exists, over and over, with the people who do the work."
+      ]
+    },
+    {
+      "q": "What is the difference between Kaizen and Kaikaku?",
+      "a": [
+        "Kaizen improves a system that can reach the target. Kaikaku replaces one that can't. Start with Kaizen, because it's cheaper and most problems need it."
+      ]
+    },
+    {
+      "q": "How long does a Kaizen take?",
+      "a": [
+        "As long as the problem needs. Some take an afternoon and some take a few months. A multi-day workshop is one way to run one, and it isn't required."
+      ]
+    },
+    {
+      "q": "What is a Kaizen event?",
+      "a": [
+        "A Kaizen event is a workshop where a team works on one process together for a set block of time. It gets the right people in one room. It only counts if the work is still done the new way after the event ends."
+      ]
+    },
+    {
+      "q": "Is Kaizen only for manufacturing?",
+      "a": [
+        "No. The two examples on this page are a hospital endoscopy suite and a food warehouse. Kaizen works on any process people repeat."
+      ]
+    }
+  ],
+  "methods-process-at-a-glance": [
+    {
+      "q": "What is a swim lane diagram?",
+      "a": [
+        "A swim lane diagram is a process map split into rows, one for each person or team. Each step sits in the row of whoever does it, so you can see the handoffs."
+      ]
+    },
+    {
+      "q": "What is the difference between a process at a glance and a swim lane diagram?",
+      "a": [
+        "A process at a glance is a swim lane diagram with a timeline. The timeline shows how long each step takes and what everyone else is doing at that moment."
+      ]
+    },
+    {
+      "q": "What is the difference between a process at a glance and a value stream map?",
+      "a": [
+        "A process at a glance shows a few roles working side by side on one clock. A value stream map follows one request from start to finish and times every step and wait, often across several departments."
+      ]
+    },
+    {
+      "q": "Do you need software to make one?",
+      "a": [
+        "No. The map on this page is sticky notes on a big sheet of paper, with the minutes marked along the bottom."
+      ]
+    },
+    {
+      "q": "How many roles should be on the map?",
+      "a": [
+        "Everyone who touches the work between the start and the end you picked. The hospital map has four lanes: the physician, the techs, and two nurses."
+      ]
+    }
+  ],
+  "methods-value-stream-mapping": [
+    {
+      "q": "What is a value stream?",
+      "a": [
+        "A value stream is everything that happens between a customer asking for something and getting it, including the waiting."
+      ]
+    },
+    {
+      "q": "What is value-added time?",
+      "a": [
+        "Value-added time is time spent on steps the customer cares about. On the hospital's slowest path it was 8 minutes out of 6,768."
+      ]
+    },
+    {
+      "q": "What is the difference between a current state map and a future state map?",
+      "a": [
+        "The current state map shows how the process runs today, with real times. The future state map shows how you want it to run. The gap between the two becomes your list of projects."
+      ]
+    },
+    {
+      "q": "What is the difference between a value stream map and a process map?",
+      "a": [
+        "A process map shows the steps and their order. A value stream map also times each step and each wait, and marks which steps add value for the customer."
+      ]
+    },
+    {
+      "q": "Does value stream mapping work outside manufacturing?",
+      "a": [
+        "Yes. The example on this page is a hospital supply chain. It works for anything that moves through several people before a customer gets it, like an approval, an invoice, or a support ticket."
+      ]
+    }
+  ],
+  "methods-sipoc": [
+    {
+      "q": "What does SIPOC stand for?",
+      "a": [
+        "SIPOC stands for suppliers, inputs, process, outputs, and customers."
+      ]
+    },
+    {
+      "q": "When should you use a SIPOC?",
+      "a": [
+        "Use one when a lot of people and channels touch a process and nobody can describe the whole thing. It's also useful before you hand a process to someone new, or to AI."
+      ]
+    },
+    {
+      "q": "What is the difference between a SIPOC and a value stream map?",
+      "a": [
+        "A SIPOC shows who and what touches a process. A value stream map shows how long each step and each wait takes. If you can't say where the work comes from, start with the SIPOC."
+      ]
+    },
+    {
+      "q": "How detailed should the process column be?",
+      "a": [
+        "A handful of steps. The support example on this page has four: the customer reaches out, someone reviews it, they resolve it, and they tell the customer."
+      ]
+    },
+    {
+      "q": "Is SIPOC a Lean tool or a Six Sigma tool?",
+      "a": [
+        "Both use it. It was around in quality programs by the late 1980s and is best known from Six Sigma, where teams often fill one in at the start of a project."
+      ]
+    }
+  ],
+  "methods-seven-wastes": [
+    {
+      "q": "What are the 7 wastes of Lean?",
+      "a": [
+        "Transport, inventory, motion, waiting, overprocessing, overproduction, and defects. Many people remember them as TIMWOOD, with the two O's standing for overproduction and overprocessing."
+      ]
+    },
+    {
+      "q": "What is the difference between muda, mura, and muri?",
+      "a": [
+        "Muda is waste, work that adds nothing for the customer. Mura is unevenness, when demand or workload swings between too much and too little. Muri is overburden, when people or machines are pushed past what they can keep up."
+      ]
+    },
+    {
+      "q": "Is there an 8th waste?",
+      "a": [
+        "Some people add an eighth: wasting people's time and talent. Vince's view is that the other seven already cover it, because the people are stuck doing work that exists to deal with those seven."
+      ]
+    },
+    {
+      "q": "Which of the 7 wastes is the worst?",
+      "a": [
+        "Ohno singled out overproduction, because it feeds the others. Make too much and you also have to store it, move it, and wait on it."
+      ]
+    },
+    {
+      "q": "Do the 7 wastes apply to office work?",
+      "a": [
+        "Yes. A support rep clicking through 10 systems to answer a billing question is motion. A dashboard nobody opens is overproduction. A request sitting in someone's inbox is waiting."
+      ]
+    }
+  ],
+  "methods-standard-work": [
+    {
+      "q": "What is the difference between standard work and an SOP?",
+      "a": [
+        "An SOP is a document. Standard work is the best known way the job is done, and a good SOP describes it. If people do something different on the floor, either the document is out of date or something is stopping them from following it."
+      ]
+    },
+    {
+      "q": "What does standard work include?",
+      "a": [
+        "The steps, who or what does them, the inputs they use, how long it takes, and what to do when something goes wrong. In manufacturing it's usually defined as takt time, work sequence, and standard inventory."
+      ]
+    },
+    {
+      "q": "What is daily standard work?",
+      "a": [
+        "Daily standard work is the set of checks and routines a person or team does every day to keep things running. In the warehouse example, it included counting stock during the day and checking produce the evening before."
+      ]
+    },
+    {
+      "q": "How often should standard work be updated?",
+      "a": [
+        "Any time someone finds a better way, and on a regular schedule even if nobody does. Vince suggests an interval like quarterly, with retraining each time."
+      ]
+    },
+    {
+      "q": "Does standard work stop people from improving things?",
+      "a": [
+        "It should do the opposite. You need a baseline to know whether a change helped. In the warehouse example, some of the crew's own workarounds were good ideas and became part of the standard."
+      ]
+    }
+  ],
+  "methods-five-s": [
+    {
+      "q": "What are the five S's in 5S?",
+      "a": [
+        "Sort, set in order, shine, standardize, and sustain. They come from the Japanese words seiri, seiton, seiso, seiketsu, and shitsuke."
+      ]
+    },
+    {
+      "q": "Is 5S just cleaning?",
+      "a": [
+        "No. Cleaning is one of the five. The point is that anyone can walk in, find what they need, and see right away when something is missing or in the wrong place."
+      ]
+    },
+    {
+      "q": "What is the difference between 5S and Kaizen?",
+      "a": [
+        "5S organizes a space. Kaizen improves a process. A messy space is often one of the things a Kaizen turns up, so 5S can be one of its fixes."
+      ]
+    },
+    {
+      "q": "How do you keep 5S going?",
+      "a": [
+        "Someone with authority has to keep looking. In the medication rooms, each hospital's chief administrative officer walked the rooms with the team every month, and each room got a score."
+      ]
+    },
+    {
+      "q": "Does 5S only work in factories?",
+      "a": [
+        "No. The example on this page is 53 hospital medication rooms. It works anywhere people share a space and need to find things fast, like a stockroom, a kitchen, or a shop."
+      ]
+    }
   ]
 }

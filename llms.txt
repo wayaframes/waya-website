@@ -23,11 +23,18 @@
   - [Replacing a Sole Supplier in 14 Months](https://www.wayaframes.com/case-studies/sole-supplier/): How a food distributor replaced its only supplier in 14 months, building owned warehouses and direct sourcing while revenue grew from $75M to $155M.
   - [Support Response, 22 Hours to 6 Minutes](https://www.wayaframes.com/case-studies/customer-support/): How a food distributor cut its first support response from 22 hours to 6 minutes with structured intake, automatic routing, and self-service.
   - [Cutting a 5-Month Patient Wait to 2](https://www.wayaframes.com/case-studies/hospital-patient-wait/): How a regional hospital GI suite cut the wait for a procedure from 5 months to 2 with faster room turnover and better pre-op readiness.
-- [Lean Methods: A3, Root Cause, Fishbone, Kaikaku](https://www.wayaframes.com/methods/): How Waya solves operating problems with Lean methods: A3 thinking, root cause analysis, Kaikaku, and the tools behind them, each shown on a real example.
+- [Lean Methods: A3, Root Cause, Kaizen, Kaikaku](https://www.wayaframes.com/methods/): How Waya solves operating problems with Lean methods: A3 thinking, root cause analysis, Kaizen, Kaikaku, and the tools behind them, with real examples.
   - [A3 Thinking: What It Is and How to Run One](https://www.wayaframes.com/methods/a3-thinking/): A3 thinking is a seven-step problem-solving method from Toyota. What it is, the steps, a worked example with real numbers, and how a small company runs one.
   - [Gap / Root Cause Analysis: What It Is, How It Works](https://www.wayaframes.com/methods/gap-analysis/): Gap / root cause analysis finds why you're missing a target and traces it to the cause. When to use it, the tools, and a worked example from Cheetah.
   - [5 Whys: Getting to the Root Cause of a Problem](https://www.wayaframes.com/methods/five-whys/): 5 Whys keeps asking why a problem happens until it reaches a cause you can change. When to use it, common mistakes, and a hospital example.
   - [Fishbone Diagram: What It Is and How to Build One](https://www.wayaframes.com/methods/fishbone-diagram/): A fishbone (Ishikawa) diagram sorts the possible causes of a problem into categories. How it works, which categories to use, and a worked example.
+  - [Kaizen: Improving a Process You Already Run](https://www.wayaframes.com/methods/kaizen/): Kaizen is Lean's way of improving a process that already exists. When to use it instead of a redesign, with real hospital and warehouse examples.
+  - [Process at a Glance: Swim Lane Maps Explained](https://www.wayaframes.com/methods/process-at-a-glance/): A process at a glance is a swim lane map on a timeline: one lane per role, showing who does what when. See a real one from a hospital procedure room.
+  - [Value Stream Mapping: Find Where the Time Goes](https://www.wayaframes.com/methods/value-stream-mapping/): Value stream mapping times every step and every wait between a request and a result. See a real hospital map: 66 minutes of work, 6,702 of waiting.
+  - [SIPOC: What Goes in Each Column, With an Example](https://www.wayaframes.com/methods/sipoc/): SIPOC maps a process on one page: suppliers, inputs, process, outputs, and customers. When to use it, with a filled-in customer support example.
+  - [The 7 Wastes of Lean, Plus Mura and Muri](https://www.wayaframes.com/methods/seven-wastes/): The 7 wastes (muda) are transport, inventory, motion, waiting, overprocessing, overproduction, and defects. See five of them in one real warehouse.
+  - [Standard Work: The Best Known Way to Do a Job](https://www.wayaframes.com/methods/standard-work/): Standard work is the best known way to do a job today: the steps, who does them, and how long they take. When to use it, with a real warehouse example.
+  - [5S: What the Five S's Mean, With a Real Example](https://www.wayaframes.com/methods/five-s/): 5S organizes a workspace: sort, set in order, shine, standardize, and sustain. See how it worked in 53 hospital medication rooms, and why it lasted.
   - [Kaikaku: Radical Change When Kaizen Isn't Enough](https://www.wayaframes.com/methods/kaikaku/): Kaikaku is radical change: you redesign the system when improving it won't close the gap. How it differs from Kaizen, with a real supply chain example.
   - [Scenario Planning: What It Is and When to Use It](https://www.wayaframes.com/methods/scenario-planning/): Scenario planning prepares you for several futures when you can't predict which one you'll get. When to use it, common mistakes, and a real example.
   - [7 Flows Analysis: Finding What Has to Be Built](https://www.wayaframes.com/methods/seven-flows/): A 7 Flows analysis checks everything that moves through a business and asks what's missing in each flow. When to use it and the mistakes to avoid.
@@ -592,3 +599,164 @@ A: Look at where each one lost points. In the example on this page, two options 
 **Q: Who invented the Pugh matrix?**
 
 A: Stuart Pugh, a British engineering professor. He presented it in a 1981 paper called Concept Selection: A Method That Works, and called the wider process controlled convergence.
+
+### Kaizen: Improving a Process You Already Run
+Source: https://www.wayaframes.com/methods/kaizen/
+
+**Q: What does Kaizen mean?**
+
+A: Kaizen is a Japanese word for improvement. In Lean, it means improving a process that already exists, over and over, with the people who do the work.
+
+**Q: What is the difference between Kaizen and Kaikaku?**
+
+A: Kaizen improves a system that can reach the target. Kaikaku replaces one that can't. Start with Kaizen, because it's cheaper and most problems need it.
+
+**Q: How long does a Kaizen take?**
+
+A: As long as the problem needs. Some take an afternoon and some take a few months. A multi-day workshop is one way to run one, and it isn't required.
+
+**Q: What is a Kaizen event?**
+
+A: A Kaizen event is a workshop where a team works on one process together for a set block of time. It gets the right people in one room. It only counts if the work is still done the new way after the event ends.
+
+**Q: Is Kaizen only for manufacturing?**
+
+A: No. The two examples on this page are a hospital endoscopy suite and a food warehouse. Kaizen works on any process people repeat.
+
+### Process at a Glance: Swim Lane Maps Explained
+Source: https://www.wayaframes.com/methods/process-at-a-glance/
+
+**Q: What is a swim lane diagram?**
+
+A: A swim lane diagram is a process map split into rows, one for each person or team. Each step sits in the row of whoever does it, so you can see the handoffs.
+
+**Q: What is the difference between a process at a glance and a swim lane diagram?**
+
+A: A process at a glance is a swim lane diagram with a timeline. The timeline shows how long each step takes and what everyone else is doing at that moment.
+
+**Q: What is the difference between a process at a glance and a value stream map?**
+
+A: A process at a glance shows a few roles working side by side on one clock. A value stream map follows one request from start to finish and times every step and wait, often across several departments.
+
+**Q: Do you need software to make one?**
+
+A: No. The map on this page is sticky notes on a big sheet of paper, with the minutes marked along the bottom.
+
+**Q: How many roles should be on the map?**
+
+A: Everyone who touches the work between the start and the end you picked. The hospital map has four lanes: the physician, the techs, and two nurses.
+
+### Value Stream Mapping: Find Where the Time Goes
+Source: https://www.wayaframes.com/methods/value-stream-mapping/
+
+**Q: What is a value stream?**
+
+A: A value stream is everything that happens between a customer asking for something and getting it, including the waiting.
+
+**Q: What is value-added time?**
+
+A: Value-added time is time spent on steps the customer cares about. On the hospital's slowest path it was 8 minutes out of 6,768.
+
+**Q: What is the difference between a current state map and a future state map?**
+
+A: The current state map shows how the process runs today, with real times. The future state map shows how you want it to run. The gap between the two becomes your list of projects.
+
+**Q: What is the difference between a value stream map and a process map?**
+
+A: A process map shows the steps and their order. A value stream map also times each step and each wait, and marks which steps add value for the customer.
+
+**Q: Does value stream mapping work outside manufacturing?**
+
+A: Yes. The example on this page is a hospital supply chain. It works for anything that moves through several people before a customer gets it, like an approval, an invoice, or a support ticket.
+
+### SIPOC: What Goes in Each Column, With an Example
+Source: https://www.wayaframes.com/methods/sipoc/
+
+**Q: What does SIPOC stand for?**
+
+A: SIPOC stands for suppliers, inputs, process, outputs, and customers.
+
+**Q: When should you use a SIPOC?**
+
+A: Use one when a lot of people and channels touch a process and nobody can describe the whole thing. It's also useful before you hand a process to someone new, or to AI.
+
+**Q: What is the difference between a SIPOC and a value stream map?**
+
+A: A SIPOC shows who and what touches a process. A value stream map shows how long each step and each wait takes. If you can't say where the work comes from, start with the SIPOC.
+
+**Q: How detailed should the process column be?**
+
+A: A handful of steps. The support example on this page has four: the customer reaches out, someone reviews it, they resolve it, and they tell the customer.
+
+**Q: Is SIPOC a Lean tool or a Six Sigma tool?**
+
+A: Both use it. It was around in quality programs by the late 1980s and is best known from Six Sigma, where teams often fill one in at the start of a project.
+
+### The 7 Wastes of Lean, Plus Mura and Muri
+Source: https://www.wayaframes.com/methods/seven-wastes/
+
+**Q: What are the 7 wastes of Lean?**
+
+A: Transport, inventory, motion, waiting, overprocessing, overproduction, and defects. Many people remember them as TIMWOOD, with the two O's standing for overproduction and overprocessing.
+
+**Q: What is the difference between muda, mura, and muri?**
+
+A: Muda is waste, work that adds nothing for the customer. Mura is unevenness, when demand or workload swings between too much and too little. Muri is overburden, when people or machines are pushed past what they can keep up.
+
+**Q: Is there an 8th waste?**
+
+A: Some people add an eighth: wasting people's time and talent. Vince's view is that the other seven already cover it, because the people are stuck doing work that exists to deal with those seven.
+
+**Q: Which of the 7 wastes is the worst?**
+
+A: Ohno singled out overproduction, because it feeds the others. Make too much and you also have to store it, move it, and wait on it.
+
+**Q: Do the 7 wastes apply to office work?**
+
+A: Yes. A support rep clicking through 10 systems to answer a billing question is motion. A dashboard nobody opens is overproduction. A request sitting in someone's inbox is waiting.
+
+### Standard Work: The Best Known Way to Do a Job
+Source: https://www.wayaframes.com/methods/standard-work/
+
+**Q: What is the difference between standard work and an SOP?**
+
+A: An SOP is a document. Standard work is the best known way the job is done, and a good SOP describes it. If people do something different on the floor, either the document is out of date or something is stopping them from following it.
+
+**Q: What does standard work include?**
+
+A: The steps, who or what does them, the inputs they use, how long it takes, and what to do when something goes wrong. In manufacturing it's usually defined as takt time, work sequence, and standard inventory.
+
+**Q: What is daily standard work?**
+
+A: Daily standard work is the set of checks and routines a person or team does every day to keep things running. In the warehouse example, it included counting stock during the day and checking produce the evening before.
+
+**Q: How often should standard work be updated?**
+
+A: Any time someone finds a better way, and on a regular schedule even if nobody does. Vince suggests an interval like quarterly, with retraining each time.
+
+**Q: Does standard work stop people from improving things?**
+
+A: It should do the opposite. You need a baseline to know whether a change helped. In the warehouse example, some of the crew's own workarounds were good ideas and became part of the standard.
+
+### 5S: What the Five S's Mean, With a Real Example
+Source: https://www.wayaframes.com/methods/five-s/
+
+**Q: What are the five S's in 5S?**
+
+A: Sort, set in order, shine, standardize, and sustain. They come from the Japanese words seiri, seiton, seiso, seiketsu, and shitsuke.
+
+**Q: Is 5S just cleaning?**
+
+A: No. Cleaning is one of the five. The point is that anyone can walk in, find what they need, and see right away when something is missing or in the wrong place.
+
+**Q: What is the difference between 5S and Kaizen?**
+
+A: 5S organizes a space. Kaizen improves a process. A messy space is often one of the things a Kaizen turns up, so 5S can be one of its fixes.
+
+**Q: How do you keep 5S going?**
+
+A: Someone with authority has to keep looking. In the medication rooms, each hospital's chief administrative officer walked the rooms with the team every month, and each room got a score.
+
+**Q: Does 5S only work in factories?**
+
+A: No. The example on this page is 53 hospital medication rooms. It works anywhere people share a space and need to find things fast, like a stockroom, a kitchen, or a shop.
