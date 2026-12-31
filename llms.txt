@@ -30,7 +30,7 @@
   - [Fishbone Diagram: What It Is and How to Build One](https://www.wayaframes.com/methods/fishbone-diagram/): A fishbone (Ishikawa) diagram sorts the possible causes of a problem into categories. How it works, which categories to use, and a worked example.
   - [Kaikaku: Radical Change When Kaizen Isn't Enough](https://www.wayaframes.com/methods/kaikaku/): Kaikaku is radical change: you redesign the system when improving it won't close the gap. How it differs from Kaizen, with a real supply chain example.
   - [Scenario Planning: What It Is and When to Use It](https://www.wayaframes.com/methods/scenario-planning/): Scenario planning prepares you for several futures when you can't predict which one you'll get. When to use it, common mistakes, and a real example.
-  - [7 Flows Analysis: Finding What Has to Be Built](https://www.wayaframes.com/methods/seven-flows/): A 7 Flows analysis checks everything that moves through a business and asks what's missing in each flow. When to use it, with a real warehouse example.
+  - [7 Flows Analysis: Finding What Has to Be Built](https://www.wayaframes.com/methods/seven-flows/): A 7 Flows analysis checks everything that moves through a business and asks what's missing in each flow. When to use it and the mistakes to avoid.
   - [Reverse Fishbone: Designing Back From the Target](https://www.wayaframes.com/methods/reverse-fishbone/): A reverse fishbone puts the target at the head of the diagram and works back to what has to be built. When to use it, common mistakes, and an example.
   - [7 Ways: Find Seven Options Before You Pick One](https://www.wayaframes.com/methods/seven-ways/): 7 Ways is a Lean method for finding seven options before you judge any of them. When to use it, common mistakes, and an example from a hospital.
   - [Pugh Matrix: Comparing Options Against Today](https://www.wayaframes.com/methods/pugh-matrix/): A Pugh matrix scores several options against one baseline with a plus, a same, or a minus. When to use it, common mistakes, and a real scored example.
@@ -518,11 +518,11 @@ Source: https://www.wayaframes.com/methods/seven-flows/
 
 **Q: What are the 7 flows?**
 
-A: There isn't one official list. A common one is products, materials, information, people, equipment, engineering and design, and money. Hospitals add their own, such as patients and providers. Cheetah, a food distributor, used its own list of 12, one for each part of the business, from sales to finance.
+A: There isn't one official list. A common one is products, materials, information, people, equipment, engineering and design, and money. Hospitals add their own, such as patients and providers.
 
 **Q: Do you need exactly seven?**
 
-A: No. Virginia Mason, a hospital system known for its Lean work, uses eight, and Cheetah used 12. Seven is a good starting point because it's enough to catch what people forget. Change the list to fit your business.
+A: No. Virginia Mason, a hospital system known for its Lean work, uses eight. Seven is a good starting point because it's enough to catch what people forget. Change the list to fit your business.
 
 **Q: Are the 7 flows the same as the 7 wastes?**
 
@@ -545,7 +545,7 @@ A: No. Some Lean and Six Sigma writers use it as we do here, with the desired ou
 
 **Q: When should you use 7 Flows instead?**
 
-A: Use 7 Flows when a lot of parts have to work together and you can't afford to miss one, such as opening a warehouse or merging two companies. Use a reverse fishbone when you know the target but don't know the parts yet.
+A: Use 7 Flows when a lot of parts have to work together and you can't afford to miss one, such as opening a second site or merging two companies. Use a reverse fishbone when you know the target but don't know the parts yet.
 
 **Q: What comes after a reverse fishbone?**
 
