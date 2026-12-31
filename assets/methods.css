@@ -69,3 +69,25 @@
 .fishbone .fb-cat { font-family: var(--font-display); font-weight: 700; font-size: 17px; fill: var(--waya-charcoal); }
 .fishbone .fb-problem { font-family: var(--font-display); font-weight: 600; font-size: 15px; fill: var(--waya-cream); }
 .fishbone figcaption { margin-top: 8px; text-align: center; font-size: 14px; color: var(--fg-2); }
+
+/* Hub map (/methods/): A3 as the frame, one row per method family. Add a .method-family per family. */
+.method-map { margin-top: 20px; border: 1px solid var(--border-1); border-radius: 18px; overflow: hidden; background: var(--white); }
+.method-frame { padding: 26px 28px; background: var(--waya-charcoal); }
+.method-family { display: grid; grid-template-columns: 270px 1fr; gap: 0 32px; padding: 28px; border-top: 1px solid var(--border-1); }
+.method-map .when {
+  margin-top: 0; font-family: var(--font-display); font-weight: 700; font-size: 13px; line-height: 1.4;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-2);
+}
+.method-map h3 { margin-top: 6px; font-size: 21px; line-height: 1.25; }
+.method-map p, .method-map li { font-size: 15.5px; line-height: 1.6; }
+.method-map p { margin-top: 8px; }
+.method-map ul { margin-top: 0; padding: 0 0 0 28px; list-style: none; border-left: 1px solid var(--border-1); }
+.method-map li + li { margin-top: 14px; }
+.method-map li > a:first-child { font-family: var(--font-display); font-weight: 700; }
+.method-frame .when { color: var(--waya-tan); }
+.method-frame h3, .method-frame p, .method article .method-frame a { color: var(--waya-cream); }
+@media (max-width: 760px) {
+  .method-frame, .method-family { padding: 22px 20px; }
+  .method-family { grid-template-columns: 1fr; }
+  .method-map ul { margin-top: 20px; padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--border-1); }
+}

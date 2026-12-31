@@ -396,7 +396,7 @@ A: No. It works on any problem with a measurable gap. Waya's founders have used 
 
 **Q: Can an AI assistant run an A3?**
 
-A: An AI assistant can facilitate one. It asks the questions in order, pushes back on solutions offered before a cause is found, and writes up the result. It cannot supply your numbers or observe your process. Lean AI, Waya's MCP server, runs A3 thinking this way inside Claude.
+A: An AI assistant can facilitate one. It asks the questions in order, pushes back on solutions offered before a cause is found, and writes up the result. It cannot supply your numbers or observe your process. Lean AI, Waya's MCP server, runs A3 thinking this way inside your LLM of choice.
 
 ### Gap / Root Cause Analysis: What It Is, How It Works
 Source: https://www.wayaframes.com/methods/gap-analysis/
