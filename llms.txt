@@ -579,7 +579,7 @@ A: They compare an option with the baseline on one criterion. A plus means bette
 
 **Q: What should you use as the baseline?**
 
-A: Usually how you do things today, because then every score answers a useful question: is this better than what we have? If you're designing something new, use the strongest option you know well.
+A: Usually how you do things today, because then every score answers a useful question: is this better than what we have? If you're designing something new, there's no "today" to compare against. Pick one of your options as the baseline and score the others against it.
 
 **Q: What is the difference between a Pugh matrix and a weighted decision matrix?**
 
