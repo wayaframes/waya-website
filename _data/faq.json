@@ -784,13 +784,13 @@
     {
       "q": "What are the 7 flows?",
       "a": [
-        "It depends on the business. Cheetah, a food distributor, used products, materials, information, people, equipment, engineering and design, and money. Hospitals that use the method count the flow of patients and the flow of providers among theirs."
+        "There isn't one official list. A common one is products, materials, information, people, equipment, engineering and design, and money. Hospitals add their own, such as patients and providers. Cheetah, a food distributor, used its own list of 12, one for each part of the business, from sales to finance."
       ]
     },
     {
       "q": "Do you need exactly seven?",
       "a": [
-        "No. Virginia Mason, a hospital system known for its Lean work, uses eight. Seven is a good default because it's enough to catch what people forget. If one doesn't fit your business, replace it with one that does."
+        "No. Virginia Mason, a hospital system known for its Lean work, uses eight, and Cheetah used 12. Seven is a good starting point because it's enough to catch what people forget. Change the list to fit your business."
       ]
     },
     {
@@ -822,7 +822,7 @@
     {
       "q": "When should you use 7 Flows instead?",
       "a": [
-        "Use 7 Flows when you want a set list so that nothing gets skipped, such as opening a warehouse or merging two companies. Use a reverse fishbone when the standard list doesn't fit and you want to choose the areas yourself."
+        "Use 7 Flows when a lot of parts have to work together and you can't afford to miss one, such as opening a warehouse or merging two companies. Use a reverse fishbone when you know the target but don't know the parts yet."
       ]
     },
     {
