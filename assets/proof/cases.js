@@ -263,7 +263,7 @@ window.WAYA_CASES = {
       "diagnosis": "Getting better at buying from the supplier couldn't fix depending on it. The system itself was the constraint, so it needed a redesign, not small improvements.",
       "fixes": [
         "Designed the new supply chain backward from the target state, across five scenarios",
-        "Turned a seven-flows gap analysis into a build list: pricing, 2,800 SKUs, a warehouse, a 35-person crew",
+        "Turned a gap analysis into a build list: pricing, 2,800 SKUs, a warehouse, a 35-person crew",
         "Ran it as a separate team and tested it with a worst-case drill before go-live"
       ],
       "results": [

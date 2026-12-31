@@ -706,7 +706,7 @@
     {
       "q": "Can an AI assistant run an A3?",
       "a": [
-        "An AI assistant can facilitate one. It asks the questions in order, pushes back on solutions offered before a cause is found, and writes up the result. It cannot supply your numbers or observe your process. Lean AI, Waya's MCP server, runs A3 thinking this way inside Claude."
+        "An AI assistant can facilitate one. It asks the questions in order, pushes back on solutions offered before a cause is found, and writes up the result. It cannot supply your numbers or observe your process. Lean AI, Waya's MCP server, runs A3 thinking this way inside your LLM of choice."
       ]
     }
   ],
@@ -809,6 +809,174 @@
       "q": "Can you use a fishbone diagram and 5 Whys together?",
       "a": [
         "Yes. Build the fishbone first to see the range of possible causes, then run 5 Whys down each bone that looks likely until you reach a cause you can act on."
+      ]
+    }
+  ],
+  "methods-kaikaku": [
+    {
+      "q": "What does Kaikaku mean?",
+      "a": [
+        "Kaikaku is a Japanese word for radical change or reform. In Lean, it means redesigning a whole system because improving the current one in small steps won't reach the target."
+      ]
+    },
+    {
+      "q": "What is the difference between Kaikaku and Kaizen?",
+      "a": [
+        "Kaizen improves a process that already exists, in small steps. Kaikaku designs a new system when the current one can't reach the target no matter how well it runs. Most companies need Kaizen most of the time."
+      ]
+    },
+    {
+      "q": "How long does a Kaikaku take?",
+      "a": [
+        "The design event is short and the build is long. At Cheetah, a food distributor, the event took two days in January 2019 and the first orders shipped from the new warehouse eight months later."
+      ]
+    },
+    {
+      "q": "Do you have to shut down the old system?",
+      "a": [
+        "No. You build the replacement in parallel and move over when it's ready. Cheetah grew from about $75M to about $155M in annualized revenue on its old supply chain while it built the new one."
+      ]
+    },
+    {
+      "q": "Is adopting AI a Kaizen or a Kaikaku?",
+      "a": [
+        "It depends on the gap. Using AI to speed up a process you already run is Kaizen. If your current operating model can't get you to the business you need to build, that's a Kaikaku problem."
+      ]
+    }
+  ],
+  "methods-scenario-planning": [
+    {
+      "q": "How many scenarios do you need?",
+      "a": [
+        "Three to five is usually enough. Cheetah, a food distributor, used five when it replaced its only supplier. With more than that, people stop being able to hold them all in their heads."
+      ]
+    },
+    {
+      "q": "What is the difference between scenario planning and forecasting?",
+      "a": [
+        "A forecast picks the most likely future and puts a number on it. Scenario planning takes several futures seriously, including unlikely ones that would hurt, and asks what you'd need in place for each."
+      ]
+    },
+    {
+      "q": "What is the difference between scenario planning and a Pugh matrix?",
+      "a": [
+        "Scenarios describe what might happen to you. A Pugh matrix compares options you might choose. You can use both: plan the scenarios first, then check which option holds up in most of them."
+      ]
+    },
+    {
+      "q": "Who invented scenario planning?",
+      "a": [
+        "It has several roots. Pierre Wack and his colleagues at Royal Dutch/Shell made it well known as a business method in the 1970s, and Peter Schwartz's 1991 book The Art of the Long View brought it to a wider audience."
+      ]
+    }
+  ],
+  "methods-seven-flows": [
+    {
+      "q": "What are the 7 flows?",
+      "a": [
+        "There isn't one official list. A common one is products, materials, information, people, equipment, engineering and design, and money. Hospitals add their own, such as patients and providers."
+      ]
+    },
+    {
+      "q": "Do you need exactly seven?",
+      "a": [
+        "No. Virginia Mason, a hospital system known for its Lean work, uses eight. Seven is a good starting point because it's enough to catch what people forget. Change the list to fit your business."
+      ]
+    },
+    {
+      "q": "Are the 7 flows the same as the 7 wastes?",
+      "a": [
+        "No. The 7 wastes are kinds of work that add no value, such as waiting, overproduction, and defects. The 7 flows are the things that have to move for the business to run, such as products, information, and money."
+      ]
+    },
+    {
+      "q": "What is the difference between 7 Flows and a value stream map?",
+      "a": [
+        "A value stream map follows one product or request from start to finish and shows where time is lost. A 7 Flows analysis looks across everything the operation needs at once and shows what's missing."
+      ]
+    }
+  ],
+  "methods-reverse-fishbone": [
+    {
+      "q": "What is the difference between a fishbone and a reverse fishbone?",
+      "a": [
+        "A fishbone has a problem at the head and possible causes on the bones. A reverse fishbone has a target at the head and the things you need to build on the bones. The first one diagnoses, and the second one designs."
+      ]
+    },
+    {
+      "q": "Does everyone use the term the same way?",
+      "a": [
+        "No. Some Lean and Six Sigma writers use it as we do here, with the desired outcome at the head. Others put a solution at the head and use the bones to list the effects it might have, which is also called a solution-effect diagram."
+      ]
+    },
+    {
+      "q": "When should you use 7 Flows instead?",
+      "a": [
+        "Use 7 Flows when a lot of parts have to work together and you can't afford to miss one, such as opening a second site or merging two companies. Use a reverse fishbone when you know the target but don't know the parts yet."
+      ]
+    },
+    {
+      "q": "What comes after a reverse fishbone?",
+      "a": [
+        "A plan with owners and dates. If there are several ways to build something on the list, generate the options with 7 Ways and compare them with a Pugh matrix."
+      ]
+    }
+  ],
+  "methods-seven-ways": [
+    {
+      "q": "Why seven?",
+      "a": [
+        "Because the first few ideas are the ones people already had. Seven is high enough that the group has to think again, and low enough to finish in one sitting."
+      ]
+    },
+    {
+      "q": "What if you can't get to seven?",
+      "a": [
+        "Stop when new ideas are only variations of the old ones. The hospital team in the example stopped at six. If you're stuck at three, bring in someone who does the work every day or someone who has never seen it."
+      ]
+    },
+    {
+      "q": "What is the difference between 7 Ways and brainstorming?",
+      "a": [
+        "Brainstorming usually ends when the room runs out of energy. 7 Ways sets a number, asks for options that work differently from each other, and leads into a side-by-side comparison."
+      ]
+    },
+    {
+      "q": "What do you do with the seven options?",
+      "a": [
+        "Compare them against how you do things today, usually with a Pugh matrix. Then check whether the best parts of two options make a better one, and test it."
+      ]
+    }
+  ],
+  "methods-pugh-matrix": [
+    {
+      "q": "What do +, S, and − mean in a Pugh matrix?",
+      "a": [
+        "They compare an option with the baseline on one criterion. A plus means better, S means about the same, and a minus means worse. The total is the pluses minus the minuses."
+      ]
+    },
+    {
+      "q": "What should you use as the baseline?",
+      "a": [
+        "Usually how you do things today, because then every score answers a useful question: is this better than what we have? If you're designing something new, there's no \"today\" to compare against. Pick one of your options as the baseline and score the others against it."
+      ]
+    },
+    {
+      "q": "What is the difference between a Pugh matrix and a weighted decision matrix?",
+      "a": [
+        "A weighted decision matrix gives each criterion a weight and each option a numeric score. A Pugh matrix only asks better, same, or worse against a baseline. It's faster, and there are fewer numbers to argue about."
+      ]
+    },
+    {
+      "q": "What if two options tie?",
+      "a": [
+        "Look at where each one lost points. In the example on this page, two options tied at +6 for different reasons, and an option that combined them scored +7."
+      ]
+    },
+    {
+      "q": "Who invented the Pugh matrix?",
+      "a": [
+        "Stuart Pugh, a British engineering professor. He presented it in a 1981 paper called Concept Selection: A Method That Works, and called the wider process controlled convergence."
       ]
     }
   ]
