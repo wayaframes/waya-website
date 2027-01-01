@@ -709,7 +709,7 @@ A: Some people add an eighth: wasting people's time and talent. Vince's view is 
 
 **Q: Which of the 7 wastes is the worst?**
 
-A: Ohno singled out overproduction, because it feeds the others. Make too much and you also have to store it, move it, and wait on it.
+A: Ohno singled out overproduction, because it feeds the others. In a factory, if you make too much, you also have to store it, move it, and wait on it. AI has brought the same problem to office work, where people can now make more reports and plans than anyone has time to review.
 
 **Q: Do the 7 wastes apply to office work?**
 
